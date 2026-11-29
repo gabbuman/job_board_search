@@ -541,7 +541,7 @@
   },
   "ada@greenhouse:ada18": {
    "err": "board returned 0 jobs (had 7); treating as outage",
-   "fails": 440,
+   "fails": 441,
    "gone": {},
    "jobs": {
     "5205963007": [
@@ -30712,6 +30712,11 @@
      "13614c0af5f1",
      1795201246
     ],
+    "8327970": [
+     1793485167,
+     "6c0d85274ff0",
+     1795992738
+    ],
     "8337721": [
      1793485167,
      "192f3f5f6733",
@@ -31803,10 +31808,6 @@
     "8324619": [
      1793485167,
      "86822d7e4ea5"
-    ],
-    "8327970": [
-     1793485167,
-     "6c0d85274ff0"
     ],
     "8330343": [
      1794823275,
@@ -37255,6 +37256,10 @@
     "1026735": [
      1795451457,
      "eb05e8c68ae5"
+    ],
+    "1026751": [
+     1795992738,
+     "1d4498fce8ff"
     ]
    },
    "name": "First Solar",
@@ -80164,10 +80169,20 @@
      "3e22ced389c6",
      1795734047
     ],
+    "/job/Raanana/Consulting-Cloud-Architect---Openshift_R-053694-1": [
+     1795150847,
+     "8d5dbd67b0dc",
+     1795992738
+    ],
     "/job/Raanana/Principal-Software-Engineer---OpenShift-Virtualization-Windows-Guests_R-055739-1": [
      1795150847,
      "ec89f3099b3d",
      1795613456
+    ],
+    "/job/Raanana/Senior-AI-Solutions-Consultant---Red-Hat-Consulting_R-059570-1": [
+     1795150847,
+     "57bed849a438",
+     1795992738
     ],
     "/job/Raleigh/Software-Engineer_R-059799": [
      1795150847,
@@ -80529,14 +80544,6 @@
     "/job/Raanana/Cloud-Consultant---Openshift_R-055393-2": [
      1795805618,
      "bf96048ae457"
-    ],
-    "/job/Raanana/Consulting-Cloud-Architect---Openshift_R-053694-1": [
-     1795150847,
-     "8d5dbd67b0dc"
-    ],
-    "/job/Raanana/Senior-AI-Solutions-Consultant---Red-Hat-Consulting_R-059570-1": [
-     1795150847,
-     "57bed849a438"
     ],
     "/job/Raleigh/OpenShift-Sales-Specialist---Carolinas-Region_R-058807-1": [
      1795150847,
@@ -84105,11 +84112,6 @@
      "02f4c2524da5",
      1794767443
     ],
-    "8231364": [
-     1793485167,
-     "d54f03deb061",
-     1795910305
-    ],
     "8232932": [
      1793485167,
      "188dd7388531",
@@ -84996,6 +84998,10 @@
     "8227725": [
      1793485167,
      "648966adba7b"
+    ],
+    "8231364": [
+     1793485167,
+     "d54f03deb061"
     ],
     "8231949": [
      1793485167,
