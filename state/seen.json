@@ -583,7 +583,7 @@
   },
   "ada@greenhouse:ada18": {
    "err": "board returned 0 jobs (had 7); treating as outage",
-   "fails": 450,
+   "fails": 451,
    "gone": {},
    "jobs": {
     "5205963007": [
@@ -5304,6 +5304,10 @@
      1796393142,
      "52a66fb1ad8d"
     ],
+    "5502425008": [
+     1796474171,
+     "4af9cd86cc75"
+    ],
     "5503211008": [
      1796441794,
      "11afe69ddab5"
@@ -6928,11 +6932,6 @@
      1793486441,
      "040a348151bf",
      1796185189
-    ],
-    "/job/Pamplona/Service-Operations-Specialist-II---Pamplona--Spain_R-100927": [
-     1793486441,
-     "5a87372302e9",
-     1795442458
     ]
    },
    "jobs": {
@@ -7044,6 +7043,10 @@
      1796421518,
      "7bcbc46933ec"
     ],
+    "/job/Madrid/Commercial-Excellence-Manager_R-101010": [
+     1796474171,
+     "46d63e3fd5dd"
+    ],
     "/job/Madrid/Manager--Business-Development-EMEA---Global-Accounts_R-100778": [
      1793486441,
      "6e6bcbd61fe4"
@@ -7056,9 +7059,17 @@
      1796362314,
      "61da564e1239"
     ],
+    "/job/Pamplona/Mechanical-Engineer-II---Sustaining---Pamplona--Spain_R-100926": [
+     1796474171,
+     "6981fe2cf06f"
+    ],
     "/job/Pamplona/Senior-Sales-Operations-Specialist---Pamplona--Spain_R-100942": [
      1793921441,
      "c07169c01e56"
+    ],
+    "/job/Pamplona/Service-Operations-Specialist-II---Pamplona--Spain_R-100927": [
+     1793486441,
+     "5a87372302e9"
     ],
     "/job/Pamplona/Supply-Chain-Specialist_R-101003": [
      1796393142,
@@ -9320,8 +9331,6 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "broadcom-vmware@workday:broadcom.wd1.myworkdayjobs.com/external_career": {
-   "err": "HTTP 429 from https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/CAN-Ontario-Remote-Location/Principal-Forward-Deployed-Engineer---AI---Developer-Platform_R027411": [
      1793485167,
@@ -9387,6 +9396,10 @@
     "/job/Ottawa-March-Road/Senior-Hardware-Engineer_R027457": [
      1793485167,
      "8cd4b4ba4d7d"
+    ],
+    "/job/Ottawa-March-Road/Software-Engineer_R028179": [
+     1796474171,
+     "8c6c71ebaf80"
     ],
     "/job/Ottawa-March-Road/Staff-AI-Systems-Thermal-Engineer_R027822": [
      1794421849,
@@ -9485,8 +9498,6 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "canadian-solar@workday:canadiansolar.wd5.myworkdayjobs.com/canadiansolar": {
-   "err": "HTTP 429 from https://canadiansolar.wd5.myworkdayjobs.com/wday/cxs/canadiansolar/CanadianSolar/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/Canada---Remote/HR-Business-Partner_10001525-1": [
      1793486441,
@@ -12063,8 +12074,6 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "ciena@workday:ciena.wd5.myworkdayjobs.com/careers": {
-   "err": "HTTP 429 from https://ciena.wd5.myworkdayjobs.com/wday/cxs/ciena/Careers/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/Baltimore/Director-IT-Program-Management-Office_R031946-1": [
      1793635315,
@@ -12652,6 +12661,10 @@
     "/job/Ottawa/Senior-Manager--Lifecycle-Management---Reliability_R031865-1": [
      1793485167,
      "d05144146458"
+    ],
+    "/job/Ottawa/Senior-Manager-Software-Development_R032233": [
+     1796474171,
+     "23edabe850c5"
     ],
     "/job/Ottawa/Senior-Mechanical-Design-Engineer_R031323": [
      1793485167,
@@ -19805,8 +19818,6 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "crowdstrike@workday:crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers": {
-   "err": "HTTP 429 from https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/crowdstrikecareers/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/Canada---Remote-AB/Customer-Success-Manager--Falcon-Shield--Remote--CAN-_R29973": [
      1793485167,
@@ -22854,11 +22865,6 @@
      "5b328872acac",
      1795105851
     ],
-    "8428818002": [
-     1793485167,
-     "1361a1c1bb21",
-     1795039256
-    ],
     "8429240002": [
      1795062643,
      "3bd99c344a0a",
@@ -24825,6 +24831,10 @@
     "8427954002": [
      1793485167,
      "868a173c239c"
+    ],
+    "8428818002": [
+     1793485167,
+     "3288591a8977"
     ],
     "8430837002": [
      1793485167,
@@ -31690,8 +31700,6 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "ecobee-generac@workday:generac.wd5.myworkdayjobs.com/external": {
-   "err": "HTTP 429 from https://generac.wd5.myworkdayjobs.com/wday/cxs/generac/External/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/Canada---Toronto/Intern-Engineering_JR16837": [
      1796271352,
@@ -47744,8 +47752,6 @@
    "since": "2026-10-31T22:40:41+00:00"
   },
   "ge-vernova@workday:gevernova.wd5.myworkdayjobs.com/vernova_externalsite": {
-   "err": "HTTP 429 from https://gevernova.wd5.myworkdayjobs.com/wday/cxs/gevernova/Vernova_ExternalSite/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/Atlanta/Construction---Commissioning-Leader_R5050423-2": [
      1795554114,
@@ -54792,8 +54798,6 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "hitachi-energy@workday:hitachi.wd1.myworkdayjobs.com/hitachi": {
-   "err": "HTTP 429 from https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/Burnaby-British-Columbia-Canada/Signalling-Design-Intern--Winter-2027-_R0146876": [
      1794335460,
@@ -59319,8 +59323,6 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "litera@workday:litera.wd12.myworkdayjobs.com/litera_careers": {
-   "err": "HTTP 429 from https://litera.wd12.myworkdayjobs.com/wday/cxs/litera/Litera_Careers/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/Canada-Toronto-ON-Office/Associate--Legal-Knowledge-Engineering_R-501333": [
      1794850249,
@@ -61166,6 +61168,11 @@
      "e04e8219e4f2",
      1794306640
     ],
+    "8201176": [
+     1793485167,
+     "e8c738e793e1",
+     1796474171
+    ],
     "8205445": [
      1793485167,
      "1e84425b0902",
@@ -62181,10 +62188,6 @@
     "8200824": [
      1793485167,
      "c032d9d45b1d"
-    ],
-    "8201176": [
-     1793485167,
-     "e8c738e793e1"
     ],
     "8201245": [
      1793485167,
@@ -64295,8 +64298,6 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "motorola-solutions-avigilon@workday:motorolasolutions.wd5.myworkdayjobs.com/careers": {
-   "err": "HTTP 429 from https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/Alberta-Remote-Work/Regional-Sales-Manager---Pelco_R69648": [
      1793485167,
@@ -64763,8 +64764,6 @@
    "since": "2026-10-31T22:40:41+00:00"
   },
   "nextpower-nextracker@workday:nextracker.wd5.myworkdayjobs.com/nextpower_careers": {
-   "err": "HTTP 429 from https://nextracker.wd5.myworkdayjobs.com/wday/cxs/nextracker/Nextpower_Careers/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/Ahihud----TA---ISR/R-D-Operations-Coordinator_NX-4889": [
      1793486441,
@@ -65289,6 +65288,10 @@
     "/job/Fremont-East-Bldg-California---USA/Sr-Mechanical-Design-Engineer_NX-5163": [
      1796271352,
      "2943f50883a4"
+    ],
+    "/job/Fremont-East-Bldg-California---USA/Staff-Engineer--Testing---Automation_NX-5223": [
+     1796474171,
+     "fcfcd4cd1a23"
     ],
     "/job/Fremont-East-Bldg-California---USA/Staff-Engineer-Program-Manager_NX-5063": [
      1794342643,
@@ -83681,6 +83684,11 @@
      "198727dcdf98",
      1796362314
     ],
+    "8260286": [
+     1793485167,
+     "8b365a59273e",
+     1796474171
+    ],
     "8263153": [
      1793485167,
      "f96c2e933ad8",
@@ -84005,6 +84013,11 @@
      1795120248,
      "9f60f9599adb",
      1796271352
+    ],
+    "8419951": [
+     1796393142,
+     "c1ebae9408aa",
+     1796474171
     ],
     "8428681": [
      1796054793,
@@ -84616,10 +84629,6 @@
     "8260070": [
      1793485167,
      "97b20358e5d3"
-    ],
-    "8260286": [
-     1793485167,
-     "8b365a59273e"
     ],
     "8261038": [
      1793485167,
@@ -85693,10 +85702,6 @@
      1796362314,
      "9b5d53dbef41"
     ],
-    "8419951": [
-     1796393142,
-     "c1ebae9408aa"
-    ],
     "8420466": [
      1796421518,
      "6e1f32177a25"
@@ -86518,6 +86523,10 @@
     "/job/Remote-US-CO/Senior-Architect--OpenShift-Infrastructure---Active-TS-SCI-Clearance_R-060411-2": [
      1795150847,
      "da4ce96a2c74"
+    ],
+    "/job/Remote-US-CT/Sales-Account-Manager-3_R-060431-1": [
+     1796474171,
+     "7f08bc32cab4"
     ],
     "/job/Remote-US-DC/Architect--OpenShift----Active-Top-Secret-Clearance_R-058261-1": [
      1795150847,
@@ -88831,6 +88840,11 @@
      "bbf6a3f70cbd",
      1796421518
     ],
+    "/job/Canada---Vancouver/Principal-Design-Engineer--Mobile--iOS-_JR370346": [
+     1796362314,
+     "923cadd23b6b",
+     1796474171
+    ],
     "/job/Canada---Vancouver/Senior-Corporate-Counsel---Commercial_JR368311": [
      1794600144,
      "1afede9f2074",
@@ -89036,10 +89050,6 @@
     "/job/Canada---Toronto/Technical-Recruiter--AI---Builder-Strategic-Hiring---Contract-_JR345705": [
      1793485167,
      "3a1d65016519"
-    ],
-    "/job/Canada---Vancouver/Principal-Design-Engineer--Mobile--iOS-_JR370346": [
-     1796362314,
-     "923cadd23b6b"
     ],
     "/job/Canada---Vancouver/Small--Medium--and-Growth-Business---Account-Executive---Vancouver--Office-Based-_JR274505": [
      1793485167,
@@ -93088,7 +93098,7 @@
   },
   "servicenow@smartrecruiters:servicenow": {
    "err": "board returned 0 jobs (had 949); treating as outage",
-   "fails": 4,
+   "fails": 5,
    "gone": {
     "744000108296495": [
      1793485167,
