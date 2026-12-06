@@ -583,7 +583,7 @@
   },
   "ada@greenhouse:ada18": {
    "err": "board returned 0 jobs (had 7); treating as outage",
-   "fails": 453,
+   "fails": 454,
    "gone": {},
    "jobs": {
     "5205963007": [
@@ -23647,6 +23647,11 @@
      "e481e9632250",
      1794517247
     ],
+    "8783602002": [
+     1793485167,
+     "bc932ba4957c",
+     1796554224
+    ],
     "8785049002": [
      1793485167,
      "887f5d659614",
@@ -26053,10 +26058,6 @@
     "8783421002": [
      1793485167,
      "e209827d1525"
-    ],
-    "8783602002": [
-     1793485167,
-     "bc932ba4957c"
     ],
     "8784103002": [
      1793485167,
@@ -32763,11 +32764,6 @@
      "0bf3e5996688",
      1794925865
     ],
-    "8240105": [
-     1793485167,
-     "ed9c31046e6a",
-     1795537851
-    ],
     "8245819": [
      1793485167,
      "83709ecca4a3",
@@ -33323,11 +33319,6 @@
      "701f83963973",
      1795203047
     ],
-    "8412060": [
-     1796011729,
-     "5d37f9babcdf",
-     1796107657
-    ],
     "8412102": [
      1796185189,
      "62507063f679",
@@ -33873,6 +33864,10 @@
     "8240077": [
      1793485167,
      "83cc287e3399"
+    ],
+    "8240105": [
+     1793485167,
+     "ed9c31046e6a"
     ],
     "8243234": [
      1793485167,
@@ -34601,6 +34596,10 @@
     "8411319": [
      1796107657,
      "57300bc65547"
+    ],
+    "8412060": [
+     1796011729,
+     "46bd2615393b"
     ],
     "8412096": [
      1796107657,
@@ -64646,6 +64645,11 @@
      "43e9d16e94e8",
      1795755647
     ],
+    "/job/Canada---St-Johns---Newfoundland--Labrador/Verafin---Enterprise-Customer-Success-Manager_R0027205-1": [
+     1794317456,
+     "2174eb85f237",
+     1796554224
+    ],
     "/job/Canada---St-Johns---Newfoundland--Labrador/Verafin---Sr-Analyst---Client-Support-Services_R0027348": [
      1794510089,
      "4573d8aaa4ff",
@@ -64733,10 +64737,6 @@
     "/job/Canada---St-Johns---Newfoundland--Labrador/Verafin---Cloud-Database-Administrator_R0027369-1": [
      1794925865,
      "eedd2fb3b866"
-    ],
-    "/job/Canada---St-Johns---Newfoundland--Labrador/Verafin---Enterprise-Customer-Success-Manager_R0027205-1": [
-     1794317456,
-     "2174eb85f237"
     ],
     "/job/Canada---St-Johns---Newfoundland--Labrador/Verafin---Sales-Development-Representative_R0026851": [
      1793486441,
@@ -73459,6 +73459,11 @@
      "9f2aba1d8ba7",
      1796185189
     ],
+    "8289604": [
+     1793485167,
+     "4ea6fb19f7fe",
+     1796554224
+    ],
     "8289693": [
      1793485167,
      "dc5d3c174336",
@@ -73613,6 +73618,11 @@
      1793485167,
      "7f47945fe5ce",
      1796271352
+    ],
+    "8334856": [
+     1795195854,
+     "781a23ec2930",
+     1796554224
     ],
     "8336694": [
      1793709048,
@@ -74492,10 +74502,6 @@
      1793485167,
      "271984117718"
     ],
-    "8289604": [
-     1793485167,
-     "4ea6fb19f7fe"
-    ],
     "8289745": [
      1793485167,
      "92d54e166812"
@@ -74651,10 +74657,6 @@
     "8333990": [
      1794330064,
      "5fcf7b62ab89"
-    ],
-    "8334856": [
-     1795195854,
-     "781a23ec2930"
     ],
     "8335184": [
      1793485167,
@@ -93118,7 +93120,7 @@
   },
   "servicenow@smartrecruiters:servicenow": {
    "err": "board returned 0 jobs (had 949); treating as outage",
-   "fails": 7,
+   "fails": 8,
    "gone": {
     "744000108296495": [
      1793485167,
@@ -103330,6 +103332,10 @@
     "99dfc810-9487-4ac1-91a8-50acefd05bae": [
      1794997849,
      "921840143720"
+    ],
+    "9b20c768-ca5a-48b0-886a-1dbd8a283c68": [
+     1796554224,
+     "5a2d7590c496"
     ],
     "9b8581c8-764c-44cf-aa40-f866e650cf6e": [
      1793485167,
@@ -116594,6 +116600,11 @@
      "4deab1201948",
      1793746845
     ],
+    "/job/Canada-BC-Vancouver/Principal---Senior-AI-Engineer_JR-0107729": [
+     1796271352,
+     "c792f4812c09",
+     1796554224
+    ],
     "/job/Canada-BC-Vancouver/Principal--Software-Development-Engineer_JR-0108059": [
      1793485167,
      "2b3e5024504b",
@@ -116709,6 +116720,11 @@
      "d79e779dc10a",
      1794297662
     ],
+    "/job/USA-CA-Pleasanton/Sr-Product-Manager--Contract-to-Cash_JR-0111263": [
+     1794012727,
+     "ab54718db0df",
+     1796554224
+    ],
     "/job/USA-CA-San-Francisco/Software-Development-Engineer--Pipedream-Connect_JR-0107821": [
      1793485167,
      "5e42095ed2cb",
@@ -116747,10 +116763,6 @@
     "/job/Canada-BC-Vancouver/Manager--Machine-Learning-Engineering---Agent-Factory--_JR-0111225": [
      1793485167,
      "440a2f8bc0b8"
-    ],
-    "/job/Canada-BC-Vancouver/Principal---Senior-AI-Engineer_JR-0107729": [
-     1796271352,
-     "c792f4812c09"
     ],
     "/job/Canada-BC-Vancouver/Principal-Product-Manager---Workday-AI_JR-0102286": [
      1793485167,
@@ -116819,10 +116831,6 @@
     "/job/USA-CA-Pleasanton/Senior-Principal-Forward-Deployed-Engineer--AI-Products_JR-0111252-1": [
      1794331843,
      "347210cfbf82"
-    ],
-    "/job/USA-CA-Pleasanton/Sr-Product-Manager--Contract-to-Cash_JR-0111263": [
-     1794012727,
-     "ab54718db0df"
     ],
     "/job/USA-CA-San-Francisco/Principal--Product-Manager_JR-IC-000069-1": [
      1793485167,
