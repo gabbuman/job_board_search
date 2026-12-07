@@ -583,7 +583,7 @@
   },
   "ada@greenhouse:ada18": {
    "err": "board returned 0 jobs (had 7); treating as outage",
-   "fails": 455,
+   "fails": 456,
    "gone": {},
    "jobs": {
     "5205963007": [
@@ -1980,6 +1980,11 @@
      1793485167,
      "88180f6fc3af",
      1795140050
+    ],
+    "5412944008": [
+     1793485167,
+     "b6d0be5c6eb2",
+     1796606943
     ],
     "5413576008": [
      1793485167,
@@ -3816,10 +3821,6 @@
     "5412734008": [
      1793485167,
      "863b440cc33c"
-    ],
-    "5412944008": [
-     1793485167,
-     "b6d0be5c6eb2"
     ],
     "5413314008": [
      1793485167,
@@ -6852,6 +6853,10 @@
     "744000165274683": [
      1796421518,
      "a6ccc0cd2df1"
+    ],
+    "744000165544369": [
+     1796606943,
+     "59548f7823bf"
     ]
    },
    "name": "Arista Networks",
@@ -8407,6 +8412,8 @@
    "since": "2026-10-31T22:40:41+00:00"
   },
   "autodesk@workday:autodesk.wd1.myworkdayjobs.com/ext": {
+   "err": "HTTP 429 from https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs (after 4 attempts)",
+   "fails": 1,
    "gone": {
     "/job/Barcelona-ESP/Technical-Sales-Specialist--Fusion_26WD105082-2": [
      1793615442,
@@ -9192,6 +9199,8 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "blackberry-qnx@workday:bb.wd3.myworkdayjobs.com/blackberry": {
+   "err": "HTTP 429 from https://bb.wd3.myworkdayjobs.com/wday/cxs/bb/BlackBerry/jobs (after 4 attempts)",
+   "fails": 1,
    "gone": {
     "/job/Ottawa-Ontario/BlackBerry-Radar--Software-Developer-in-Test_20260339-1": [
      1795217444,
@@ -9338,6 +9347,8 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "broadcom-vmware@workday:broadcom.wd1.myworkdayjobs.com/external_career": {
+   "err": "HTTP 429 from https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs (after 4 attempts)",
+   "fails": 1,
    "gone": {
     "/job/CAN-Ontario-Remote-Location/Principal-Forward-Deployed-Engineer---AI---Developer-Platform_R027411": [
      1793485167,
@@ -9425,6 +9436,8 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "cadence@workday:cadence.wd1.myworkdayjobs.com/external_careers": {
+   "err": "HTTP 429 from https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/External_Careers/jobs (after 4 attempts)",
+   "fails": 1,
    "gone": {
     "/job/HOME-CANADA_ON/Software-Engineer-II_R55721-1": [
      1793485167,
@@ -12081,6 +12094,8 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "ciena@workday:ciena.wd5.myworkdayjobs.com/careers": {
+   "err": "HTTP 429 from https://ciena.wd5.myworkdayjobs.com/wday/cxs/ciena/Careers/jobs (after 4 attempts)",
+   "fails": 1,
    "gone": {
     "/job/Baltimore/Director-IT-Program-Management-Office_R031946-1": [
      1793635315,
@@ -19835,6 +19850,8 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "crowdstrike@workday:crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers": {
+   "err": "HTTP 429 from https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/crowdstrikecareers/jobs (after 4 attempts)",
+   "fails": 1,
    "gone": {
     "/job/Canada---Remote-AB/Customer-Success-Manager--Falcon-Shield--Remote--CAN-_R29973": [
      1793485167,
@@ -31720,6 +31737,8 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "ecobee-generac@workday:generac.wd5.myworkdayjobs.com/external": {
+   "err": "HTTP 429 from https://generac.wd5.myworkdayjobs.com/wday/cxs/generac/External/jobs (after 4 attempts)",
+   "fails": 1,
    "gone": {
     "/job/Canada---Toronto/Intern-Engineering_JR16837": [
      1796271352,
@@ -47755,6 +47774,8 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "fronius-canada@workday:fronius.wd3.myworkdayjobs.com/job_board": {
+   "err": "HTTP 429 from https://fronius.wd3.myworkdayjobs.com/wday/cxs/fronius/Job_Board/jobs (after 4 attempts)",
+   "fails": 1,
    "gone": {
     "/job/Mississauga/Warehouse-Material-Handler_REQ-10009589": [
      1793486441,
@@ -48161,6 +48182,8 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "general-motors-canada@workday:generalmotors.wd5.myworkdayjobs.com/careers_gm": {
+   "err": "HTTP 429 from https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs (after 4 attempts)",
+   "fails": 1,
    "gone": {
     "/job/Edmonton-Alberta-Canada/Warehouse-Associate_JR-202624439": [
      1795015862,
@@ -52762,6 +52785,11 @@
      "92609306688a",
      1795606243
     ],
+    "3dec0326-43dd-47a3-beed-5ecebecd3591": [
+     1794578451,
+     "aa953394ffd6",
+     1796606943
+    ],
     "3ea5e27b-0efc-4338-9bf0-292dd49736ab": [
      1793485167,
      "8afb7db8909a",
@@ -53156,11 +53184,6 @@
      1793485167,
      "af82fc4061d3",
      1795069841
-    ],
-    "ba1dd03d-f8fa-4097-8aa1-757fe17b2166": [
-     1793485167,
-     "9a13a986efbe",
-     1794538845
     ],
     "c0449af2-3742-4ece-88d7-75fd076f80e9": [
      1793485167,
@@ -53689,10 +53712,6 @@
     "3dddfa17-83f1-47d9-8777-aead971ea23c": [
      1795015862,
      "76d517d9ada9"
-    ],
-    "3dec0326-43dd-47a3-beed-5ecebecd3591": [
-     1794578451,
-     "aa953394ffd6"
     ],
     "4154ddf4-99e3-4863-9509-826a6faddeea": [
      1793485167,
@@ -54418,6 +54437,10 @@
      1794394001,
      "3e053242547c"
     ],
+    "ba1dd03d-f8fa-4097-8aa1-757fe17b2166": [
+     1793485167,
+     "9a13a986efbe"
+    ],
     "ba8a6b0a-f791-4d06-8f1a-b960825cd7f8": [
      1794691845,
      "aa7a5d596e0b"
@@ -54702,6 +54725,10 @@
      1793485167,
      "38c13ef9f5dc"
     ],
+    "e791e8a0-10dc-4f6e-bcbd-8945c6884ed3": [
+     1796606943,
+     "4292388312dc"
+    ],
     "e8696182-927b-4a66-a058-be39ab583e7b": [
      1793887247,
      "7278d8f3b87f"
@@ -54733,6 +54760,10 @@
     "ec074cbf-8d48-4661-b26c-1fdfb01df783": [
      1793485167,
      "2f9f7ab8cf06"
+    ],
+    "ec3d3b54-226c-450f-ac0a-842126d91309": [
+     1796606943,
+     "9b81c1218d48"
     ],
     "ecfc45be-fc15-4c16-a419-509c998b6c80": [
      1793485167,
@@ -54823,6 +54854,8 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "hitachi-energy@workday:hitachi.wd1.myworkdayjobs.com/hitachi": {
+   "err": "HTTP 429 from https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs (after 4 attempts)",
+   "fails": 1,
    "gone": {
     "/job/Burnaby-British-Columbia-Canada/Signalling-Design-Intern--Winter-2027-_R0146876": [
      1794335460,
@@ -55878,6 +55911,8 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "hpe@workday:hpe.wd5.myworkdayjobs.com/jobsathpe": {
+   "err": "HTTP 429 from https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs (after 4 attempts)",
+   "fails": 1,
    "gone": {
     "/job/All-British-Columbia-Canada/Principal-AI-ML-Engineer_1219019-2": [
      1794515443,
@@ -56350,6 +56385,8 @@
    "since": "2026-10-31T22:40:41+00:00"
   },
   "intel@workday:intel.wd1.myworkdayjobs.com/external": {
+   "err": "HTTP 429 from https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs (after 4 attempts)",
+   "fails": 1,
    "gone": {
     "/job/Canada-Toronto/Compiler-Engineer_JR0286164-1": [
      1793485167,
@@ -56734,11 +56771,6 @@
      "1a1cd8fd7cef",
      1795188678
     ],
-    "4291665009": [
-     1793485167,
-     "1a1cd8fd7cef",
-     1796503993
-    ],
     "4291671009": [
      1793485167,
      "2e83a80a3f9f",
@@ -56889,11 +56921,6 @@
      "85dbfd474244",
      1793727042
     ],
-    "4480550009": [
-     1793829673,
-     "a6275f454d95",
-     1796523395
-    ],
     "4480611009": [
      1793831458,
      "a428a6f5e241",
@@ -56918,11 +56945,6 @@
      1795194051,
      "1a1cd8fd7cef",
      1795203047
-    ],
-    "4517284009": [
-     1795201246,
-     "864ded22279f",
-     1796503993
     ]
    },
    "jobs": {
@@ -56945,6 +56967,10 @@
     "4268921009": [
      1793485167,
      "fe722282c08b"
+    ],
+    "4291665009": [
+     1793485167,
+     "1a1cd8fd7cef"
     ],
     "4302607009": [
      1793485167,
@@ -57078,6 +57104,10 @@
      1793806241,
      "bca655df32e3"
     ],
+    "4480550009": [
+     1793829673,
+     "a6275f454d95"
+    ],
     "4508439009": [
      1794843041,
      "52811bd55773"
@@ -57117,6 +57147,10 @@
     "4513694009": [
      1795037452,
      "b31ab1c928f9"
+    ],
+    "4517284009": [
+     1795201246,
+     "864ded22279f"
     ],
     "4520355009": [
      1795536064,
@@ -59833,6 +59867,8 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "marvell@workday:marvell.wd1.myworkdayjobs.com/marvellcareers": {
+   "err": "HTTP 429 from https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs (after 4 attempts)",
+   "fails": 1,
    "gone": {
     "/job/CA-ON---Ottawa/Senior-Staff-Engineer-Analog-Mixed-Signal-Design---Optical_2600104-1": [
      1793485167,
@@ -64321,6 +64357,8 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "motorola-solutions-avigilon@workday:motorolasolutions.wd5.myworkdayjobs.com/careers": {
+   "err": "HTTP 429 from https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs (after 4 attempts)",
+   "fails": 1,
    "gone": {
     "/job/Alberta-Remote-Work/Regional-Sales-Manager---Pelco_R69648": [
      1793485167,
@@ -66350,6 +66388,8 @@
    "since": "2026-10-31T22:40:41+00:00"
   },
   "northland-power@workday:northlandpower.wd3.myworkdayjobs.com/externalcs": {
+   "err": "HTTP 429 from https://northlandpower.wd3.myworkdayjobs.com/wday/cxs/northlandpower/ExternalCS/jobs (after 4 attempts)",
+   "fails": 1,
    "gone": {
     "/job/Careers-Manitoulin-Island-ON-Canada/Site-Technician_R-2675": [
      1793485167,
@@ -85928,6 +85968,8 @@
    "since": "2026-10-31T22:40:41+00:00"
   },
   "red-hat@workday:redhat.wd5.myworkdayjobs.com/jobs": {
+   "err": "HTTP 429 from https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs (after 4 attempts)",
+   "fails": 1,
    "gone": {
     "/job/Amsterdam---MSO/Customer-Success-Executive_R-058438-1": [
      1795150847,
@@ -87124,6 +87166,8 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "rockwell-automation@workday:rockwellautomation.wd1.myworkdayjobs.com/external_rockwell_automation": {
+   "err": "HTTP 429 from https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External_Rockwell_Automation/jobs (after 4 attempts)",
+   "fails": 1,
    "gone": {
     "/job/Brampton-Ontario-Canada/EDGE-Program--Technical-Sales---Consulting--Account-Manager--Canada-_R26-5258-2": [
      1793485167,
@@ -90659,11 +90703,6 @@
      "f282dee8cb1c",
      1795185058
     ],
-    "8359068": [
-     1794002468,
-     "7e2753bc81a1",
-     1796523395
-    ],
     "8359072": [
      1793977252,
      "f7f31e2fe42c",
@@ -91692,6 +91731,10 @@
     "8358996": [
      1794947447,
      "820fd20e2b0c"
+    ],
+    "8359068": [
+     1794002468,
+     "7e2753bc81a1"
     ],
     "8359070": [
      1793977252,
@@ -92925,6 +92968,8 @@
    "since": "2026-10-31T22:40:41+00:00"
   },
   "semtech-sierra-wireless@workday:semtech.wd1.myworkdayjobs.com/semtechcareers": {
+   "err": "HTTP 429 from https://semtech.wd1.myworkdayjobs.com/wday/cxs/semtech/SemtechCareers/jobs (after 4 attempts)",
+   "fails": 1,
    "gone": {
     "/job/CAN---Burlington-ON/Analog-Design-Engineer-Intern_REQ3622": [
      1793485167,
@@ -93130,7 +93175,7 @@
   },
   "servicenow@smartrecruiters:servicenow": {
    "err": "board returned 0 jobs (had 949); treating as outage",
-   "fails": 9,
+   "fails": 10,
    "gone": {
     "744000108296495": [
      1793485167,
@@ -106945,6 +106990,11 @@
      "4c17c3b33f4d",
      1794965444
     ],
+    "8248509": [
+     1793485167,
+     "4fe14804499f",
+     1796606943
+    ],
     "8249865": [
      1793485167,
      "9377c391674c",
@@ -109135,10 +109185,6 @@
      1793485167,
      "ae083d053d08"
     ],
-    "8248509": [
-     1793485167,
-     "4fe14804499f"
-    ],
     "8249652": [
      1793485167,
      "b9531151395f"
@@ -110422,6 +110468,10 @@
     "8440260": [
      1796271352,
      "d3567395efb1"
+    ],
+    "8441541": [
+     1796606943,
+     "e136a0883683"
     ],
     "8442867": [
      1796362314,
@@ -116519,6 +116569,8 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "wolters-kluwer-teammate-standardfusion@workday:wk.wd3.myworkdayjobs.com/external": {
+   "err": "HTTP 429 from https://wk.wd3.myworkdayjobs.com/wday/cxs/wk/External/jobs (after 4 attempts)",
+   "fails": 1,
    "gone": {
     "/job/CAN---North-York/Customer-Service-Representative--Bilingual-French-English-_R0059998": [
      1793486441,
@@ -116598,6 +116650,8 @@
    "since": "2026-10-31T22:40:41+00:00"
   },
   "workday@workday:workday.wd5.myworkdayjobs.com/workday": {
+   "err": "HTTP 429 from https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs (after 4 attempts)",
+   "fails": 1,
    "gone": {
     "/job/Canada-BC-Vancouver/DevOps-Engineer--Evisort-AI_JR-0110243": [
      1793485167,
@@ -120106,6 +120160,6 @@
    "since": "2026-10-31T22:19:27+00:00"
   }
  },
- "heartbeat": "2026-W49",
+ "heartbeat": "2026-W50",
  "v": 1
 }
