@@ -583,7 +583,7 @@
   },
   "ada@greenhouse:ada18": {
    "err": "board returned 0 jobs (had 7); treating as outage",
-   "fails": 456,
+   "fails": 457,
    "gone": {},
    "jobs": {
     "5205963007": [
@@ -2276,6 +2276,11 @@
      "29698371a0c8",
      1794432962
     ],
+    "5443882008": [
+     1793485167,
+     "154cfe16436b",
+     1796639388
+    ],
     "5443897008": [
      1796107657,
      "7b6a5132bfb9",
@@ -2655,6 +2660,11 @@
      1796185189,
      "38ee31990dd5",
      1796362314
+    ],
+    "5497724008": [
+     1796362314,
+     "0bba1be9eb3f",
+     1796639388
     ]
    },
    "jobs": {
@@ -4202,10 +4212,6 @@
      1793485167,
      "1765d6e663e2"
     ],
-    "5443882008": [
-     1793485167,
-     "154cfe16436b"
-    ],
     "5444002008": [
      1793898048,
      "e2961b6525f4"
@@ -5122,10 +5128,6 @@
      1796185189,
      "299dfbc016e7"
     ],
-    "5497724008": [
-     1796362314,
-     "0bba1be9eb3f"
-    ],
     "5497737008": [
      1796362314,
      "41a584f3059e"
@@ -5145,6 +5147,14 @@
     "5497865008": [
      1796271352,
      "fb6bb4d82575"
+    ],
+    "5498169008": [
+     1796639388,
+     "d134ffc38e2d"
+    ],
+    "5498173008": [
+     1796639388,
+     "409ff9fc0e82"
     ],
     "5498210008": [
      1796185189,
@@ -5226,6 +5236,10 @@
      1796271352,
      "b1a229f5fbf4"
     ],
+    "5499347008": [
+     1796639388,
+     "816bdd662c0a"
+    ],
     "5499471008": [
      1796421518,
      "7ff52ca7f600"
@@ -5257,6 +5271,10 @@
     "5499991008": [
      1796362314,
      "c49901c8586c"
+    ],
+    "5500029008": [
+     1796639388,
+     "9e2ae9f43253"
     ],
     "5500928008": [
      1796441794,
@@ -5578,6 +5596,11 @@
      1793485167,
      "84d8d7f50321",
      1794310240
+    ],
+    "744000101650945": [
+     1793485167,
+     "b7c24749ef4c",
+     1796639388
     ],
     "744000106364274": [
      1793485167,
@@ -6017,10 +6040,6 @@
     "744000101547755": [
      1793485167,
      "c9c0251b000a"
-    ],
-    "744000101650945": [
-     1793485167,
-     "b7c24749ef4c"
     ],
     "744000103096425": [
      1793485167,
@@ -6857,6 +6876,10 @@
     "744000165544369": [
      1796606943,
      "59548f7823bf"
+    ],
+    "744000165692103": [
+     1796639388,
+     "a8b9cce057ac"
     ]
    },
    "name": "Arista Networks",
@@ -7175,6 +7198,16 @@
      "e9f27a2e839b",
      1793626242
     ],
+    "744000148704969": [
+     1793486441,
+     "c4749ebe560f",
+     1796639388
+    ],
+    "744000150933739": [
+     1793486441,
+     "8b425e853beb",
+     1796639388
+    ],
     "744000152458102": [
      1793486441,
      "f0902dde06a5",
@@ -7205,17 +7238,9 @@
      1793486441,
      "6c3e290848f1"
     ],
-    "744000148704969": [
-     1793486441,
-     "c4749ebe560f"
-    ],
     "744000148962809": [
      1793486441,
      "9871c2212f47"
-    ],
-    "744000150933739": [
-     1793486441,
-     "8b425e853beb"
     ],
     "744000151060693": [
      1793486441,
@@ -7392,6 +7417,11 @@
      1793485167,
      "a18a978c8348",
      1795588239
+    ],
+    "4728417005": [
+     1793485167,
+     "01174ad9498b",
+     1796639388
     ],
     "4729060005": [
      1793485167,
@@ -7865,10 +7895,6 @@
     "4728001005": [
      1793485167,
      "06e41c53e2e9"
-    ],
-    "4728417005": [
-     1793485167,
-     "01174ad9498b"
     ],
     "4728420005": [
      1793485167,
@@ -8412,8 +8438,6 @@
    "since": "2026-10-31T22:40:41+00:00"
   },
   "autodesk@workday:autodesk.wd1.myworkdayjobs.com/ext": {
-   "err": "HTTP 429 from https://autodesk.wd1.myworkdayjobs.com/wday/cxs/autodesk/Ext/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/Barcelona-ESP/Technical-Sales-Specialist--Fusion_26WD105082-2": [
      1793615442,
@@ -8745,6 +8769,10 @@
     "001bef5a-f9ca-4516-a408-c9dab0fdb1ad": [
      1795201246,
      "2501a4f74270"
+    ],
+    "0574212c-fbdf-49e5-a34c-164530c93170": [
+     1796639388,
+     "289adc065c77"
     ],
     "0626d5fa-86eb-4441-8e11-01bf8d2cab68": [
      1793485167,
@@ -9199,8 +9227,6 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "blackberry-qnx@workday:bb.wd3.myworkdayjobs.com/blackberry": {
-   "err": "HTTP 429 from https://bb.wd3.myworkdayjobs.com/wday/cxs/bb/BlackBerry/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/Ottawa-Ontario/BlackBerry-Radar--Software-Developer-in-Test_20260339-1": [
      1795217444,
@@ -9347,8 +9373,6 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "broadcom-vmware@workday:broadcom.wd1.myworkdayjobs.com/external_career": {
-   "err": "HTTP 429 from https://broadcom.wd1.myworkdayjobs.com/wday/cxs/broadcom/External_Career/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/CAN-Ontario-Remote-Location/Principal-Forward-Deployed-Engineer---AI---Developer-Platform_R027411": [
      1793485167,
@@ -9436,8 +9460,6 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "cadence@workday:cadence.wd1.myworkdayjobs.com/external_careers": {
-   "err": "HTTP 429 from https://cadence.wd1.myworkdayjobs.com/wday/cxs/cadence/External_Careers/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/HOME-CANADA_ON/Software-Engineer-II_R55721-1": [
      1793485167,
@@ -12094,8 +12116,6 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "ciena@workday:ciena.wd5.myworkdayjobs.com/careers": {
-   "err": "HTTP 429 from https://ciena.wd5.myworkdayjobs.com/wday/cxs/ciena/Careers/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/Baltimore/Director-IT-Program-Management-Office_R031946-1": [
      1793635315,
@@ -13154,6 +13174,10 @@
     "0b37e462-04ce-43c9-b5e1-1f65e279fc05": [
      1793485167,
      "ba7a8a85e244"
+    ],
+    "0be406c8-5842-4665-8394-21e92e0a1c43": [
+     1796639388,
+     "93c5fb187f6f"
     ],
     "0c43faa1-e44d-4c2f-8c52-2a3a3cb18d6a": [
      1795113046,
@@ -14398,6 +14422,11 @@
      "4fd933be8986",
      1796362314
     ],
+    "8172404": [
+     1793485167,
+     "19299af9bffc",
+     1796639388
+    ],
     "8172411": [
      1793485167,
      "d9d545013428",
@@ -15552,10 +15581,6 @@
     "8172200": [
      1793485167,
      "e648817d5c88"
-    ],
-    "8172404": [
-     1793485167,
-     "19299af9bffc"
     ],
     "8172554": [
      1793485167,
@@ -16861,6 +16886,10 @@
      1795519847,
      "edb2cfb03cf3"
     ],
+    "8411035": [
+     1796639388,
+     "19760880fc03"
+    ],
     "8411224": [
      1795545041,
      "7cb367d85721"
@@ -17247,6 +17276,11 @@
      "0af7eb5aac7f",
      1795104059
     ],
+    "4e3694ee-d051-497f-bb3b-8cff3d7f578f": [
+     1793485167,
+     "8f4a3bcd7341",
+     1796639388
+    ],
     "52a2b83b-7537-4e88-af7b-e4e9630a96e0": [
      1793485167,
      "44ecc6c072fc",
@@ -17575,10 +17609,6 @@
     "49a6485c-c449-4e07-8001-cafc97a39a13": [
      1793485167,
      "e2ed75a040e0"
-    ],
-    "4e3694ee-d051-497f-bb3b-8cff3d7f578f": [
-     1793485167,
-     "8f4a3bcd7341"
     ],
     "4ef5101e-b083-49cd-808a-54c754d159e5": [
      1793485167,
@@ -19850,8 +19880,6 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "crowdstrike@workday:crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers": {
-   "err": "HTTP 429 from https://crowdstrike.wd5.myworkdayjobs.com/wday/cxs/crowdstrike/crowdstrikecareers/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/Canada---Remote-AB/Customer-Success-Manager--Falcon-Shield--Remote--CAN-_R29973": [
      1793485167,
@@ -20671,6 +20699,11 @@
      1793485167,
      "bbcfd4fa3b9e",
      1793656861
+    ],
+    "d3302242-b267-46b2-a3d4-4200cfe5e9a5": [
+     1795109451,
+     "230e3d85997a",
+     1796639388
     ],
     "d3cebc93-f12c-416a-aca9-1cdb507cc13c": [
      1793485167,
@@ -21788,10 +21821,6 @@
      1794258059,
      "0fe2e81a0811"
     ],
-    "d3302242-b267-46b2-a3d4-4200cfe5e9a5": [
-     1795109451,
-     "230e3d85997a"
-    ],
     "d3a40fbc-0fdb-495a-a8ce-5d1adaf8a795": [
      1793815290,
      "eb9f423c26db"
@@ -22805,6 +22834,11 @@
      "b250b3302453",
      1793669450
     ],
+    "8200547002": [
+     1794351661,
+     "926fc65b2bb4",
+     1796639388
+    ],
     "8210383002": [
      1793485167,
      "c7ea00726ce8",
@@ -22889,11 +22923,6 @@
      1793485167,
      "b0ffb78135d9",
      1796362314
-    ],
-    "8407895002": [
-     1793485167,
-     "90af5f7845b4",
-     1795370449
     ],
     "8423291002": [
      1793485167,
@@ -23120,6 +23149,11 @@
      "28223f99fef1",
      1794247285
     ],
+    "8546786002": [
+     1793485167,
+     "11e15cbfa6d6",
+     1796639388
+    ],
     "8548986002": [
      1793485167,
      "7046f60d19a6",
@@ -23199,6 +23233,11 @@
      1793485167,
      "edc827bb52e9",
      1794902446
+    ],
+    "8569566002": [
+     1793485167,
+     "de45401f4d36",
+     1796639388
     ],
     "8569608002": [
      1793485167,
@@ -24089,11 +24128,6 @@
      1794718841,
      "be8fd0dfb1bf",
      1795606243
-    ],
-    "8967979002": [
-     1796421518,
-     "4546df91a852",
-     1796441794
     ]
    },
    "jobs": {
@@ -24657,10 +24691,6 @@
      1793485167,
      "0d0df796d831"
     ],
-    "8200547002": [
-     1794351661,
-     "926fc65b2bb4"
-    ],
     "8200692002": [
      1793485167,
      "9e2cc70b4861"
@@ -24828,6 +24858,10 @@
     "8407875002": [
      1793485167,
      "0735d7df2852"
+    ],
+    "8407895002": [
+     1793485167,
+     "90af5f7845b4"
     ],
     "8407913002": [
      1793485167,
@@ -25181,10 +25215,6 @@
      1793485167,
      "1367f7a4da84"
     ],
-    "8546786002": [
-     1793485167,
-     "11e15cbfa6d6"
-    ],
     "8548502002": [
      1793485167,
      "efd103149b49"
@@ -25324,10 +25354,6 @@
     "8569562002": [
      1793485167,
      "2657a0d125b3"
-    ],
-    "8569566002": [
-     1793485167,
-     "de45401f4d36"
     ],
     "8569574002": [
      1793485167,
@@ -27445,6 +27471,10 @@
      1796185189,
      "f32cff29711f"
     ],
+    "8967979002": [
+     1796421518,
+     "4546df91a852"
+    ],
     "8968061002": [
      1796271352,
      "da6ab961b6b4"
@@ -27542,6 +27572,11 @@
      1793485167,
      "e7a774c06418",
      1795739444
+    ],
+    "7452669": [
+     1793485167,
+     "2624124c3f67",
+     1796639388
     ],
     "7496237": [
      1793613652,
@@ -27973,6 +28008,11 @@
      "ca9928d045fe",
      1794987039
     ],
+    "8238714": [
+     1793485167,
+     "32824c223f02",
+     1796639388
+    ],
     "8239749": [
      1793485167,
      "556ed421861e",
@@ -28123,10 +28163,10 @@
      "78da71a91d1b",
      1794502873
     ],
-    "8355189": [
-     1793889046,
-     "25dcb9c54932",
-     1795167040
+    "8354556": [
+     1794025843,
+     "39804246ed86",
+     1796639388
     ],
     "8358479": [
      1793959260,
@@ -28460,10 +28500,6 @@
     "7442122": [
      1793485167,
      "1b52affbf97e"
-    ],
-    "7452669": [
-     1793485167,
-     "2624124c3f67"
     ],
     "7453034": [
      1793485167,
@@ -29089,10 +29125,6 @@
      1793485167,
      "8790bff8d6fc"
     ],
-    "8238714": [
-     1793485167,
-     "32824c223f02"
-    ],
     "8240769": [
      1793485167,
      "e9c1fa495ac0"
@@ -29433,9 +29465,9 @@
      1795440641,
      "d00a3fb0febc"
     ],
-    "8354556": [
-     1794025843,
-     "39804246ed86"
+    "8355189": [
+     1793889046,
+     "25dcb9c54932"
     ],
     "8356637": [
      1794422326,
@@ -31737,8 +31769,6 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "ecobee-generac@workday:generac.wd5.myworkdayjobs.com/external": {
-   "err": "HTTP 429 from https://generac.wd5.myworkdayjobs.com/wday/cxs/generac/External/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/Canada---Toronto/Intern-Engineering_JR16837": [
      1796271352,
@@ -34729,6 +34759,14 @@
      1796271352,
      "597e9d3de15e"
     ],
+    "8433057": [
+     1796639388,
+     "8880d4f9d7f6"
+    ],
+    "8435426": [
+     1796639388,
+     "19e8aadd2454"
+    ],
     "8435432": [
      1796393142,
      "00baa355e36d"
@@ -35192,6 +35230,11 @@
      "a96c784a9b9b",
      1793858446
     ],
+    "a2910e63-1dcc-4da2-a8ee-bc2a044e4613": [
+     1793892679,
+     "16b42b463f23",
+     1796639388
+    ],
     "a3097257-a07a-4a7e-b9fe-b8555c1a0fa7": [
      1793485167,
      "f3d8aeacab44",
@@ -35301,6 +35344,11 @@
      1793485167,
      "120aabf53eb2",
      1793752240
+    ],
+    "d7df0937-d88a-4cd1-8d7a-a38f176910d6": [
+     1793485167,
+     "fd21691b3084",
+     1796639388
     ],
     "db7abc8d-67b1-4d64-a623-59be88d65fba": [
      1793485167,
@@ -35638,10 +35686,6 @@
      1794951043,
      "b66187af4afd"
     ],
-    "a2910e63-1dcc-4da2-a8ee-bc2a044e4613": [
-     1793892679,
-     "16b42b463f23"
-    ],
     "a435a526-e2b3-4fcf-a732-0e70864178bb": [
      1793572240,
      "aaf8095221ea"
@@ -35713,10 +35757,6 @@
     "d2443707-b19e-49c2-b2ec-de0c4c889089": [
      1793637049,
      "64c8332d7f3f"
-    ],
-    "d7df0937-d88a-4cd1-8d7a-a38f176910d6": [
-     1793485167,
-     "fd21691b3084"
     ],
     "daf083cd-feda-4f28-ae49-7922b1a26ed7": [
      1793485167,
@@ -35854,6 +35894,11 @@
      1793486441,
      "f96b069a5f17",
      1795028489
+    ],
+    "oPRWAfwW": [
+     1793486441,
+     "3bf62f7df047",
+     1796639388
     ],
     "oS8MAfw6": [
      1793486441,
@@ -35997,6 +36042,10 @@
     ]
    },
    "jobs": {
+    "o7k9BfwV": [
+     1796639388,
+     "f1949cae8340"
+    ],
     "o7oaBfw0": [
      1796271352,
      "40c9acb3a970"
@@ -36044,10 +36093,6 @@
     "oPBMAfww": [
      1793486441,
      "26316cdbe63c"
-    ],
-    "oPRWAfwW": [
-     1793486441,
-     "3bf62f7df047"
     ],
     "oTy9BfwV": [
      1796271352,
@@ -37275,6 +37320,11 @@
      "33e3330c3a28",
      1795593651
     ],
+    "8370658": [
+     1794499270,
+     "714e3542a1f7",
+     1796639388
+    ],
     "8373760": [
      1794352397,
      "61feb24d23bc",
@@ -37444,10 +37494,6 @@
     "8364688": [
      1794317456,
      "6d880734ac0d"
-    ],
-    "8370658": [
-     1794499270,
-     "714e3542a1f7"
     ],
     "8371972": [
      1794340879,
@@ -37684,6 +37730,10 @@
     "3b0220e9-68b8-4192-8593-be4347514193": [
      1793486441,
      "a2a2b7afb24d"
+    ],
+    "3c1ea33b-a901-44c1-8176-a7a48b90d2de": [
+     1796639388,
+     "d0b254200e70"
     ],
     "46e4ed3a-5bef-4819-a87a-ada2100e4850": [
      1794353446,
@@ -40479,10 +40529,30 @@
      "4e403ba93db4",
      1794591048
     ],
+    "8179022003": [
+     1793811655,
+     "3333ed38d767",
+     1796639388
+    ],
+    "8195548003": [
+     1793813441,
+     "214674fb6cbe",
+     1796639388
+    ],
     "8196171003": [
      1793919660,
      "97a2d3c62721",
      1795467680
+    ],
+    "8196257003": [
+     1793883665,
+     "4e331a0bb741",
+     1796639388
+    ],
+    "8196546003": [
+     1793883665,
+     "fa8146791299",
+     1796639388
     ],
     "8198205003": [
      1794337266,
@@ -41065,29 +41135,13 @@
      1793851253,
      "feda24726865"
     ],
-    "8179022003": [
-     1793811655,
-     "3333ed38d767"
-    ],
-    "8195548003": [
-     1793813441,
-     "214674fb6cbe"
-    ],
     "8196173003": [
      1793835043,
      "6cfd2d939a18"
     ],
-    "8196257003": [
-     1793883665,
-     "4e331a0bb741"
-    ],
     "8196267003": [
      1794420051,
      "1b3782daed4f"
-    ],
-    "8196546003": [
-     1793883665,
-     "fa8146791299"
     ],
     "8196773003": [
      1793928641,
@@ -41823,6 +41877,11 @@
      1793485167,
      "b01db6d96bce",
      1794565838
+    ],
+    "21498": [
+     1793485167,
+     "4160c07c36c5",
+     1796639388
     ],
     "21641": [
      1793485167,
@@ -43289,6 +43348,11 @@
      "7057c4d95bb3",
      1796185189
     ],
+    "24938": [
+     1794834045,
+     "6c13f0fc2ef4",
+     1796639388
+    ],
     "24940": [
      1794508242,
      "6508839d30bf",
@@ -43772,10 +43836,6 @@
     "21497": [
      1793485167,
      "1be65cf8f6cb"
-    ],
-    "21498": [
-     1793485167,
-     "4160c07c36c5"
     ],
     "21518": [
      1796185189,
@@ -47097,10 +47157,6 @@
      1794479446,
      "b933d66666aa"
     ],
-    "24938": [
-     1794834045,
-     "6c13f0fc2ef4"
-    ],
     "24939": [
      1794432962,
      "54009e387061"
@@ -47653,6 +47709,10 @@
      1796185189,
      "96002dfa1090"
     ],
+    "25152": [
+     1796639388,
+     "fb874c8e6e14"
+    ],
     "25158": [
      1796393142,
      "36c71ede9399"
@@ -47680,6 +47740,10 @@
     "25170": [
      1796271352,
      "891e6263c661"
+    ],
+    "25172": [
+     1796639388,
+     "3e43a4f487bd"
     ],
     "25174": [
      1796362314,
@@ -47774,8 +47838,6 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "fronius-canada@workday:fronius.wd3.myworkdayjobs.com/job_board": {
-   "err": "HTTP 429 from https://fronius.wd3.myworkdayjobs.com/wday/cxs/fronius/Job_Board/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/Mississauga/Warehouse-Material-Handler_REQ-10009589": [
      1793486441,
@@ -47933,6 +47995,11 @@
      "fcc860d9ea7e",
      1796107657
     ],
+    "/job/Markham/Protection-Element-Embedded-SW-Developer-_R5053313-2": [
+     1793485167,
+     "a0a67d0c1169",
+     1796639388
+    ],
     "/job/Markham/R-D-Leader---GridBeats-portfolio_R5053976-2": [
      1793887247,
      "f637ea962f85",
@@ -47962,6 +48029,11 @@
      1793977252,
      "ce0839918759",
      1794583852
+    ],
+    "/job/Peterborough-CAN/Lead-Controls-Engineer_R5058850-2": [
+     1794855646,
+     "fbad8205d56a",
+     1796639388
     ],
     "/job/Peterborough-CAN/Renewal-Parts-Engineering-Support_R5055932": [
      1793485167,
@@ -48105,10 +48177,6 @@
      1795543260,
      "3e4f897a523f"
     ],
-    "/job/Markham/Protection-Element-Embedded-SW-Developer-_R5053313-2": [
-     1793485167,
-     "a0a67d0c1169"
-    ],
     "/job/Markham/R-D-Lean-Leader-and-Change-Manager_R5059313-2": [
      1795120248,
      "bd688932ecc9"
@@ -48132,10 +48200,6 @@
     "/job/Montreal/Ingnieur-lectrique---Sous-Station---Electrical-Substation-Engineer_R5057307-2": [
      1793485167,
      "2e7199c2ad32"
-    ],
-    "/job/Peterborough-CAN/Lead-Controls-Engineer_R5058850-2": [
-     1794855646,
-     "fbad8205d56a"
     ],
     "/job/Remote/Software-Consulting-Engineer---T-D-Configuration-Systems-and-software-solutions_R5051379-2": [
      1796421518,
@@ -48182,8 +48246,6 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "general-motors-canada@workday:generalmotors.wd5.myworkdayjobs.com/careers_gm": {
-   "err": "HTTP 429 from https://generalmotors.wd5.myworkdayjobs.com/wday/cxs/generalmotors/Careers_GM/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/Edmonton-Alberta-Canada/Warehouse-Associate_JR-202624439": [
      1795015862,
@@ -49194,6 +49256,11 @@
      "3803f4655050",
      1794580254
     ],
+    "8808549002": [
+     1793485167,
+     "6bec96172218",
+     1796639388
+    ],
     "8811842002": [
      1793485167,
      "81a73d9b5997",
@@ -49534,6 +49601,11 @@
      "9557ebdc12cd",
      1795701647
     ],
+    "8926443002": [
+     1794808864,
+     "a73e7c92ee57",
+     1796639388
+    ],
     "8926653002": [
      1794576643,
      "d68ae2059164",
@@ -49847,10 +49919,6 @@
     "8806017002": [
      1793485167,
      "bd09329e2768"
-    ],
-    "8808549002": [
-     1793485167,
-     "6bec96172218"
     ],
     "8814596002": [
      1793485167,
@@ -50248,10 +50316,6 @@
      1793658639,
      "e6e11a85a1aa"
     ],
-    "8926443002": [
-     1794808864,
-     "a73e7c92ee57"
-    ],
     "8926445002": [
      1794810657,
      "b76c4dc59fac"
@@ -50551,6 +50615,10 @@
     "8966976002": [
      1796271352,
      "7f08b4257fc4"
+    ],
+    "8968064002": [
+     1796639388,
+     "b72f1ddb69fc"
     ],
     "8968272002": [
      1796393142,
@@ -51653,6 +51721,11 @@
      "902584591fb5",
      1793739421
     ],
+    "6242367004": [
+     1793728877,
+     "7280b1119d18",
+     1796639388
+    ],
     "6250115004": [
      1793827846,
      "3253fbae9624",
@@ -52106,10 +52179,6 @@
     "6240857004": [
      1793741454,
      "11f491186e92"
-    ],
-    "6242367004": [
-     1793728877,
-     "7280b1119d18"
     ],
     "6250630004": [
      1793975465,
@@ -52609,6 +52678,11 @@
      1793485167,
      "f03ec71847be",
      1793813441
+    ],
+    "0f979347-a9f9-4aa3-8689-b2a14a7675bf": [
+     1793831458,
+     "a6ed61f25975",
+     1796639388
     ],
     "0fd353e8-616d-44f4-b93a-bed92f15b043": [
      1793485167,
@@ -53465,10 +53539,6 @@
      1793485167,
      "57a9fc1075d1"
     ],
-    "0f979347-a9f9-4aa3-8689-b2a14a7675bf": [
-     1793831458,
-     "a6ed61f25975"
-    ],
     "0fee5b72-c326-40ad-b33e-24521cb3aabe": [
      1796271352,
      "dab12e53d9dc"
@@ -53520,6 +53590,10 @@
     "16b67976-02a3-4179-9eca-afc86c551b8a": [
      1793485167,
      "c401b1d0a864"
+    ],
+    "17c2e1da-6d41-42b8-80c6-3043685209ee": [
+     1796639388,
+     "86a17d79b2dc"
     ],
     "19db4c0a-8883-43c3-b667-60463098feb2": [
      1793485167,
@@ -54854,8 +54928,6 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "hitachi-energy@workday:hitachi.wd1.myworkdayjobs.com/hitachi": {
-   "err": "HTTP 429 from https://hitachi.wd1.myworkdayjobs.com/wday/cxs/hitachi/hitachi/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/Burnaby-British-Columbia-Canada/Signalling-Design-Intern--Winter-2027-_R0146876": [
      1794335460,
@@ -54917,20 +54989,10 @@
      "142b669a9d26",
      1796421518
     ],
-    "/job/Raleigh-North-Carolina-United-States/Ingnieur-principal-de-projet---HVDC-Senior-Project-Lead-Engineer-HVDC_R0139687-1": [
-     1793485167,
-     "3f364c47fec2",
-     1796421518
-    ],
     "/job/Raleigh-North-Carolina-United-States/Manager-Project-Management--PMO--North-America_R0144643": [
      1793885441,
      "cde7dbdb296c",
      1794265256
-    ],
-    "/job/Raleigh-North-Carolina-United-States/Technical-Design-Sales-Specialist---Power-Systems-Application-Engineering_R0135595": [
-     1793485167,
-     "ef90f41f50f1",
-     1796393142
     ],
     "/job/Remote---British-Columbia-Canada/Qualified-Electric-Worker---Field-Services_R0110957": [
      1793925042,
@@ -55300,6 +55362,10 @@
      1794861067,
      "e6e1a793ddd8"
     ],
+    "/job/Raleigh-North-Carolina-United-States/Ingnieur-principal-de-projet---HVDC-Senior-Project-Lead-Engineer-HVDC_R0139687-1": [
+     1793485167,
+     "3f364c47fec2"
+    ],
     "/job/Raleigh-North-Carolina-United-States/Internal-Communications-Lead--BU-Service_R0146531": [
      1793485167,
      "55812d5c0a33"
@@ -55347,6 +55413,10 @@
     "/job/Raleigh-North-Carolina-United-States/Talent-Acquisition-Partner---Contract_R0147595": [
      1793485167,
      "68f0385b66ba"
+    ],
+    "/job/Raleigh-North-Carolina-United-States/Technical-Design-Sales-Specialist---Power-Systems-Application-Engineering_R0135595": [
+     1793485167,
+     "ef90f41f50f1"
     ],
     "/job/STS-Toronto---Mississauga-Project/Senior-Security-Analyst_R0071889": [
      1793485167,
@@ -55905,14 +55975,16 @@
     "8435156": [
      1796185189,
      "5524794eb1c8"
+    ],
+    "8438207": [
+     1796639388,
+     "aeeb31b063f3"
     ]
    },
    "name": "Hootsuite",
    "since": "2026-10-31T22:19:27+00:00"
   },
   "hpe@workday:hpe.wd5.myworkdayjobs.com/jobsathpe": {
-   "err": "HTTP 429 from https://hpe.wd5.myworkdayjobs.com/wday/cxs/hpe/Jobsathpe/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/All-British-Columbia-Canada/Principal-AI-ML-Engineer_1219019-2": [
      1794515443,
@@ -56101,6 +56173,10 @@
     "/job/Ottawa-Ontario/Enterprise-Account-Manager_1215352": [
      1793485167,
      "3f04d3d2d1db"
+    ],
+    "/job/Ottawa-Ontario/HPC---AI-Senior-Datacenter-Solutions-Consultant_1218851-3": [
+     1796639388,
+     "48882850d3df"
     ],
     "/job/St-Laurent-Quebec-Canada/Software-Development-Intern--AI-Assisted-Development--Summer-2027------Stagiaire-en-dveloppement-de--logiciel--dveloppement-assist-par-l-IA--t-2027-_1214294-1": [
      1795138244,
@@ -56385,8 +56461,6 @@
    "since": "2026-10-31T22:40:41+00:00"
   },
   "intel@workday:intel.wd1.myworkdayjobs.com/external": {
-   "err": "HTTP 429 from https://intel.wd1.myworkdayjobs.com/wday/cxs/intel/External/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/Canada-Toronto/Compiler-Engineer_JR0286164-1": [
      1793485167,
@@ -59867,8 +59941,6 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "marvell@workday:marvell.wd1.myworkdayjobs.com/marvellcareers": {
-   "err": "HTTP 429 from https://marvell.wd1.myworkdayjobs.com/wday/cxs/marvell/MarvellCareers/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/CA-ON---Ottawa/Senior-Staff-Engineer-Analog-Mixed-Signal-Design---Optical_2600104-1": [
      1793485167,
@@ -60812,6 +60884,11 @@
      "a7c6cacfdddb",
      1796362314
     ],
+    "7335567": [
+     1793703659,
+     "2d301f94c876",
+     1796639388
+    ],
     "7362411": [
      1793485167,
      "b9dcbff6da88",
@@ -61041,6 +61118,11 @@
      1795048240,
      "887a5a29f0e5",
      1795062643
+    ],
+    "8107301": [
+     1793485167,
+     "4fc86d0eae49",
+     1796639388
     ],
     "8109743": [
      1793485167,
@@ -61327,6 +61409,11 @@
      "b2af62925e46",
      1796393142
     ],
+    "8240010": [
+     1793485167,
+     "d3b85063f5e8",
+     1796639388
+    ],
     "8241351": [
      1793485167,
      "c0b34319dfd3",
@@ -61541,6 +61628,11 @@
      1796185189,
      "6b88b25ff6ad",
      1796271352
+    ],
+    "8438421": [
+     1796362314,
+     "fea3eebe3a25",
+     1796639388
     ]
    },
    "jobs": {
@@ -61691,10 +61783,6 @@
     "7335205": [
      1793876449,
      "45760b498239"
-    ],
-    "7335567": [
-     1793703659,
-     "2d301f94c876"
     ],
     "7337287": [
      1793485167,
@@ -62024,10 +62112,6 @@
      1793485167,
      "804db0635beb"
     ],
-    "8107301": [
-     1793485167,
-     "4fc86d0eae49"
-    ],
     "8109873": [
      1793485167,
      "2bec3af4c1c4"
@@ -62151,6 +62235,10 @@
     "8163002": [
      1793485167,
      "866f0bbde110"
+    ],
+    "8168865": [
+     1796639388,
+     "72e930d82087"
     ],
     "8170615": [
      1793485167,
@@ -62383,10 +62471,6 @@
     "8238623": [
      1793485167,
      "dbaaa1973b0a"
-    ],
-    "8240010": [
-     1793485167,
-     "d3b85063f5e8"
     ],
     "8242325": [
      1793485167,
@@ -63236,13 +63320,13 @@
      1796362314,
      "43f07a28bb1a"
     ],
+    "8437321": [
+     1796639388,
+     "703109e898c2"
+    ],
     "8438101": [
      1796362314,
      "cee86cf6e1be"
-    ],
-    "8438421": [
-     1796362314,
-     "fea3eebe3a25"
     ],
     "8439002": [
      1796362314,
@@ -63263,6 +63347,10 @@
     "8446535": [
      1796421518,
      "1d327e7e231a"
+    ],
+    "8447081": [
+     1796639388,
+     "1f73d5d18a28"
     ],
     "8447084": [
      1796421518,
@@ -63547,6 +63635,11 @@
      1793485167,
      "5bd85bff1f6f",
      1795453262
+    ],
+    "8905068002": [
+     1794290446,
+     "8b69d3766892",
+     1796639388
     ],
     "8906566002": [
      1793485167,
@@ -64080,10 +64173,6 @@
      1793626242,
      "bebd582c9879"
     ],
-    "8905068002": [
-     1794290446,
-     "8b69d3766892"
-    ],
     "8905070002": [
      1794893443,
      "b47837c7309d"
@@ -64357,8 +64446,6 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "motorola-solutions-avigilon@workday:motorolasolutions.wd5.myworkdayjobs.com/careers": {
-   "err": "HTTP 429 from https://motorolasolutions.wd5.myworkdayjobs.com/wday/cxs/motorolasolutions/Careers/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/Alberta-Remote-Work/Regional-Sales-Manager---Pelco_R69648": [
      1793485167,
@@ -65032,11 +65119,6 @@
      "16ab86c2c4f0",
      1794450640
     ],
-    "/job/Hyderabad-Telangana---IND/Sourcing-Analyst_NX-4746": [
-     1793486441,
-     "a42a1b9812b1",
-     1794898857
-    ],
     "/job/Hyderabad-Telangana---IND/Sr-Analyst--Supply-Chain---North-America_NX-4735": [
      1793795446,
      "6d732bdc9fd9",
@@ -65217,10 +65299,35 @@
      "8e9d6aadf921",
      1794798065
     ],
+    "/job/Sorocaba-Sao-Paulo---BRA/Component-Engineer-and-Technical-Library-Specialist_NX-4106": [
+     1793486441,
+     "ef77d3df3c90",
+     1796639388
+    ],
     "/job/Sorocaba-Sao-Paulo---BRA/Contract-Manager_NX-5086": [
      1794342643,
      "8bbd2eb49558",
      1794400257
+    ],
+    "/job/Sorocaba-Sao-Paulo---BRA/Manager--Software-and-Firmware-Quality-Engineering_NX-4861": [
+     1793486441,
+     "a8e0367a40a8",
+     1796639388
+    ],
+    "/job/Sorocaba-Sao-Paulo---BRA/Mechanical-Design-Engineer-III_NX-4925": [
+     1793486441,
+     "52af4986060e",
+     1796639388
+    ],
+    "/job/Sorocaba-Sao-Paulo---BRA/QA-Automation_NX-3595-1": [
+     1793486441,
+     "2a1956e42e6b",
+     1796639388
+    ],
+    "/job/Sorocaba-Sao-Paulo---BRA/Robot-Operator_NX-4390": [
+     1793486441,
+     "3f482129630d",
+     1796639388
     ],
     "/job/Sorocaba-Sao-Paulo---BRA/Sales-Analyst_NX-4859": [
      1793486441,
@@ -65237,10 +65344,20 @@
      "dfea3ef41663",
      1795726846
     ],
+    "/job/Sorocaba-Sao-Paulo---BRA/Sr-Mechanical-Design-Engineer_NX-4923": [
+     1793486441,
+     "24d5ea130511",
+     1796639388
+    ],
     "/job/Sorocaba-Sao-Paulo---BRA/Sr-Systems-Engineer---Power-Conversion_NX-4654": [
      1793486441,
      "fca9bd87c46f",
      1793674844
+    ],
+    "/job/Sorocaba-Sao-Paulo---BRA/Staff-Engineering-Program-Manager_NX-4947": [
+     1793486441,
+     "9b1df58fffc0",
+     1796639388
     ],
     "/job/Sorocaba-Sao-Paulo---BRA/Systems-Engineer---Tracker-Controls_NX-4439": [
      1793486441,
@@ -65835,6 +65952,10 @@
      1793486441,
      "45fb5ed36418"
     ],
+    "/job/Hyderabad-Telangana---IND/Senior-Full-Stack-Developer_NX-5244": [
+     1796639388,
+     "454f12d52435"
+    ],
     "/job/Hyderabad-Telangana---IND/Senior-GRC-Analyst_NX-2912": [
      1793486441,
      "c43d9948938b"
@@ -65846,6 +65967,14 @@
     "/job/Hyderabad-Telangana---IND/Senior-Manager---Sales---Operations-Finance---FP-A_NX-4379": [
      1793486441,
      "bc9d06e5ffc3"
+    ],
+    "/job/Hyderabad-Telangana---IND/Senior-Salesforce-CPQ-Developer_NX-5264": [
+     1796639388,
+     "66699eef0cdf"
+    ],
+    "/job/Hyderabad-Telangana---IND/Senior-Salesforce-Tester_NX-5262-1": [
+     1796639388,
+     "5781c1e6e8b9"
     ],
     "/job/Hyderabad-Telangana---IND/Senior-Sourcing-Manager_NX-4905-1": [
      1796362314,
@@ -65867,9 +65996,17 @@
      1793486441,
      "eb874990e2fe"
     ],
+    "/job/Hyderabad-Telangana---IND/Senior-Technical-Program-Manager_NX-5263": [
+     1796639388,
+     "16ab86c2c4f0"
+    ],
     "/job/Hyderabad-Telangana---IND/Software-Engineer_NX-2672-2": [
      1793486441,
      "3c9b7990b462"
+    ],
+    "/job/Hyderabad-Telangana---IND/Sourcing-Analyst_NX-4746": [
+     1793486441,
+     "a42a1b9812b1"
     ],
     "/job/Hyderabad-Telangana---IND/Sr-Anaplan-Analyst_NX-4962": [
      1793973648,
@@ -66179,10 +66316,6 @@
      1795467680,
      "70e17758d225"
     ],
-    "/job/Sorocaba-Sao-Paulo---BRA/Component-Engineer-and-Technical-Library-Specialist_NX-4106": [
-     1793486441,
-     "ef77d3df3c90"
-    ],
     "/job/Sorocaba-Sao-Paulo---BRA/Embedded-Software-Product-Manager_NX-2756-2": [
      1793486441,
      "75276741afbd"
@@ -66219,17 +66352,9 @@
      1794256260,
      "977c9df66014"
     ],
-    "/job/Sorocaba-Sao-Paulo---BRA/Manager--Software-and-Firmware-Quality-Engineering_NX-4861": [
-     1793486441,
-     "a8e0367a40a8"
-    ],
     "/job/Sorocaba-Sao-Paulo---BRA/Materials-Planner-Analyst_NX-5103": [
      1794409281,
      "60c84d975f72"
-    ],
-    "/job/Sorocaba-Sao-Paulo---BRA/Mechanical-Design-Engineer-III_NX-4925": [
-     1793486441,
-     "52af4986060e"
     ],
     "/job/Sorocaba-Sao-Paulo---BRA/Mechanical-Test-Engineer_NX-5102": [
      1794337266,
@@ -66238,14 +66363,6 @@
     "/job/Sorocaba-Sao-Paulo---BRA/Product-Applications-Engineer_NX-5087": [
      1794256260,
      "20238b15e379"
-    ],
-    "/job/Sorocaba-Sao-Paulo---BRA/QA-Automation_NX-3595-1": [
-     1793486441,
-     "2a1956e42e6b"
-    ],
-    "/job/Sorocaba-Sao-Paulo---BRA/Robot-Operator_NX-4390": [
-     1793486441,
-     "3f482129630d"
     ],
     "/job/Sorocaba-Sao-Paulo---BRA/Robotics-Test-Engineer-II_NX-5116": [
      1795525256,
@@ -66283,10 +66400,6 @@
      1793486441,
      "0a805d312f3d"
     ],
-    "/job/Sorocaba-Sao-Paulo---BRA/Sr-Mechanical-Design-Engineer_NX-4923": [
-     1793486441,
-     "24d5ea130511"
-    ],
     "/job/Sorocaba-Sao-Paulo---BRA/Sr-Project-Engineer---True-Capture_NX-4801": [
      1793977252,
      "0d7c39690a24"
@@ -66298,10 +66411,6 @@
     "/job/Sorocaba-Sao-Paulo---BRA/Sr-Quality-Analyst_NX-5088": [
      1794924098,
      "d00936fdf952"
-    ],
-    "/job/Sorocaba-Sao-Paulo---BRA/Staff-Engineering-Program-Manager_NX-4947": [
-     1793486441,
-     "9b1df58fffc0"
     ],
     "/job/Sorocaba-Sao-Paulo---BRA/Structural-Engineer-I_NX-3257": [
      1793486441,
@@ -66388,8 +66497,6 @@
    "since": "2026-10-31T22:40:41+00:00"
   },
   "northland-power@workday:northlandpower.wd3.myworkdayjobs.com/externalcs": {
-   "err": "HTTP 429 from https://northlandpower.wd3.myworkdayjobs.com/wday/cxs/northlandpower/ExternalCS/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/Careers-Manitoulin-Island-ON-Canada/Site-Technician_R-2675": [
      1793485167,
@@ -66795,6 +66902,11 @@
      "be71ef6c6e59",
      1796054793
     ],
+    "oEJIAfwp": [
+     1793485167,
+     "e35ca9b688fa",
+     1796639388
+    ],
     "oEaJAfwR": [
      1793485167,
      "a299faece9c9",
@@ -66809,11 +66921,6 @@
      1793485167,
      "65ffc30ab947",
      1795026642
-    ],
-    "oHQOAfwF": [
-     1793485167,
-     "6d94a25fea72",
-     1796441794
     ],
     "oHS6AfwZ": [
      1795105851,
@@ -66859,6 +66966,16 @@
      1793485167,
      "fde86de23ef5",
      1794504642
+    ],
+    "oLraBfwH": [
+     1796393142,
+     "c7db855ab81a",
+     1796639388
+    ],
+    "oLw6AfwH": [
+     1795575652,
+     "11e4fe49ef85",
+     1796639388
     ],
     "oM46Afwg": [
      1794843041,
@@ -66995,11 +67112,6 @@
      "192648220c47",
      1795633256
     ],
-    "obKVAfwa": [
-     1793890848,
-     "b50105d5f35a",
-     1796421518
-    ],
     "oc8HAfwl": [
      1793485167,
      "ded30218cc0c",
@@ -67035,11 +67147,6 @@
      "3ccbcd6fed25",
      1793898048
     ],
-    "ofXPzfwk": [
-     1794547841,
-     "e7cc7e688f45",
-     1796393142
-    ],
     "ogPDAfw2": [
      1793485167,
      "a6d1f6764444",
@@ -67059,6 +67166,11 @@
      1793485167,
      "9c8b817669d6",
      1794916844
+    ],
+    "ojXqAfw0": [
+     1793485167,
+     "f0fc6f345176",
+     1796639388
     ],
     "olK3Afws": [
      1794794197,
@@ -67288,6 +67400,10 @@
      1793485167,
      "78d1d03539f4"
     ],
+    "oAFMzfwk": [
+     1796639388,
+     "bd2a47f046d3"
+    ],
     "oAZ1AfwU": [
      1793485167,
      "9f80fc80be01"
@@ -67336,10 +67452,6 @@
      1796271352,
      "565fc9a07cff"
     ],
-    "oEJIAfwp": [
-     1793485167,
-     "e35ca9b688fa"
-    ],
     "oEWzAfwt": [
      1793485167,
      "8df962fae9d7"
@@ -67375,6 +67487,10 @@
     "oGwPAfwl": [
      1793485167,
      "d24e436497ec"
+    ],
+    "oHQOAfwF": [
+     1793485167,
+     "6d94a25fea72"
     ],
     "oHcTAfw6": [
      1794330064,
@@ -67419,14 +67535,6 @@
     "oLmVAfwm": [
      1793485167,
      "a76be8a1b13f"
-    ],
-    "oLraBfwH": [
-     1796393142,
-     "c7db855ab81a"
-    ],
-    "oLw6AfwH": [
-     1795575652,
-     "11e4fe49ef85"
     ],
     "oLzYAfwC": [
      1793485167,
@@ -67520,6 +67628,10 @@
      1793485167,
      "b8933c01e571"
     ],
+    "obKVAfwa": [
+     1793890848,
+     "b50105d5f35a"
+    ],
     "obzYAfw2": [
      1793485167,
      "ce29c2ebb82f"
@@ -67539,6 +67651,10 @@
     "oet0Afw1": [
      1793485167,
      "7145715c4d51"
+    ],
+    "ofXPzfwk": [
+     1794547841,
+     "e7cc7e688f45"
     ],
     "ogDAAfwN": [
      1793485167,
@@ -67567,10 +67683,6 @@
     "oiWRAfwp": [
      1793485167,
      "4d8e0595ceff"
-    ],
-    "ojXqAfw0": [
-     1793485167,
-     "f0fc6f345176"
     ],
     "ojY3AfwE": [
      1793846671,
@@ -72721,6 +72833,11 @@
      "02830dc5dd27",
      1795431648
     ],
+    "7893046": [
+     1794376846,
+     "7558cfb5ee8b",
+     1796639388
+    ],
     "7902204": [
      1793485167,
      "2e1c1ee74194",
@@ -72900,6 +73017,11 @@
      1793485167,
      "0b1f0fea4325",
      1793709048
+    ],
+    "8095974": [
+     1793485167,
+     "f604e1992221",
+     1796639388
     ],
     "8102363": [
      1795104059,
@@ -73276,6 +73398,11 @@
      "21241ada4a05",
      1795098644
     ],
+    "8242317": [
+     1793485167,
+     "3d74dec85be5",
+     1796639388
+    ],
     "8242557": [
      1793485167,
      "22d7790ad389",
@@ -73335,6 +73462,11 @@
      1793485167,
      "f37725e54a4b",
      1793824243
+    ],
+    "8258803": [
+     1793485167,
+     "d44c92002159",
+     1796639388
     ],
     "8258817": [
      1793485167,
@@ -73760,6 +73892,16 @@
      1796107657,
      "50df8434adc7",
      1796362314
+    ],
+    "8441021": [
+     1796362314,
+     "33cbd5ab2b95",
+     1796639388
+    ],
+    "8441023": [
+     1796362314,
+     "02830dc5dd27",
+     1796639388
     ]
    },
    "jobs": {
@@ -73890,10 +74032,6 @@
     "7882676": [
      1793485167,
      "b20310bb6bb1"
-    ],
-    "7893046": [
-     1794376846,
-     "7558cfb5ee8b"
     ],
     "7897264": [
      1794391251,
@@ -74058,10 +74196,6 @@
     "8095459": [
      1794204045,
      "43551c0eb0c3"
-    ],
-    "8095974": [
-     1793485167,
-     "f604e1992221"
     ],
     "8097489": [
      1793485167,
@@ -74355,10 +74489,6 @@
      1793485167,
      "c943fd6c833a"
     ],
-    "8242317": [
-     1793485167,
-     "3d74dec85be5"
-    ],
     "8242386": [
      1793485167,
      "0853af31161d"
@@ -74450,10 +74580,6 @@
     "8258402": [
      1793485167,
      "e2420b4105b4"
-    ],
-    "8258803": [
-     1793485167,
-     "d44c92002159"
     ],
     "8260224": [
      1793485167,
@@ -75155,6 +75281,10 @@
      1796271352,
      "8768a39743a4"
     ],
+    "8437968": [
+     1796639388,
+     "910b3c0aa994"
+    ],
     "8438710": [
      1796362314,
      "baacc261ec07"
@@ -75179,12 +75309,8 @@
      1796393142,
      "d4d40ca3b489"
     ],
-    "8441021": [
-     1796362314,
-     "33cbd5ab2b95"
-    ],
-    "8441023": [
-     1796362314,
+    "8441027": [
+     1796639388,
      "02830dc5dd27"
     ],
     "8447261": [
@@ -77415,6 +77541,11 @@
      "4420f5875b2a",
      1794933041
     ],
+    "c2016d32-1994-471d-8900-1b49259c647c": [
+     1793856651,
+     "bc93523e2a0f",
+     1796639388
+    ],
     "c2921990-3fff-469a-a117-f6a8f2a3d50c": [
      1793485167,
      "0a745836028f",
@@ -77978,6 +78109,10 @@
     "0d06daee-298b-4594-a67b-8955d07adb22": [
      1795559443,
      "8a1e8e04c295"
+    ],
+    "0db002fa-9475-4222-9741-b4186914e370": [
+     1796639388,
+     "abe8788614a8"
     ],
     "0dc614c9-4eec-475f-b215-5480fe41317a": [
      1793907043,
@@ -78918,6 +79053,10 @@
     "50d89082-42a3-42ca-93f5-2110b87a3be6": [
      1793485167,
      "4ad938edcef5"
+    ],
+    "50f842ee-dcd1-4570-a9b6-bf52a9a1ad31": [
+     1796639388,
+     "2e221c1450c3"
     ],
     "513e213c-2cb1-40d2-950d-3919ff5a68b5": [
      1795028489,
@@ -80147,6 +80286,10 @@
      1796362314,
      "eb8d9ca2a134"
     ],
+    "a49e0044-d261-4286-a789-17ca09b3efab": [
+     1796639388,
+     "8d8ddb622f8b"
+    ],
     "a4ea79c8-e79f-4126-8c1f-032289024961": [
      1793485167,
      "c28954fd4c28"
@@ -80486,10 +80629,6 @@
     "c1a28411-266b-487b-8ef3-03efb254fc36": [
      1793485167,
      "3cdd1d17ff22"
-    ],
-    "c2016d32-1994-471d-8900-1b49259c647c": [
-     1793856651,
-     "bc93523e2a0f"
     ],
     "c233b365-dcda-4104-b6c1-793cf20c2b1b": [
      1795500042,
@@ -81847,6 +81986,11 @@
      "a1f5a39b6c53",
      1794083452
     ],
+    "8ede25ea-9212-4007-bb99-feae4d1a3014": [
+     1793485167,
+     "0b4a511389bd",
+     1796639388
+    ],
     "8f2873af-9149-4037-a36f-2dda73cee1a0": [
      1793485167,
      "d7ac4a0d633b",
@@ -82234,10 +82378,6 @@
     "8a976851-9bef-4b07-8d36-567fa9540aef": [
      1793485167,
      "19d4ce39a618"
-    ],
-    "8ede25ea-9212-4007-bb99-feae4d1a3014": [
-     1793485167,
-     "0b4a511389bd"
     ],
     "8fe61c73-0daf-4432-a47d-44714c1ef764": [
      1793485167,
@@ -83321,6 +83461,11 @@
      "a29e867f4be1",
      1796271352
     ],
+    "8114100": [
+     1793485167,
+     "99809d321382",
+     1796639388
+    ],
     "8114972": [
      1793485167,
      "c3f423881ff2",
@@ -83570,6 +83715,11 @@
      1793730675,
      "5c4746f3c3e4",
      1794832250
+    ],
+    "8190484": [
+     1793485167,
+     "c682f9ffcf06",
+     1796639388
     ],
     "8190691": [
      1793485167,
@@ -84262,10 +84412,6 @@
      1793485167,
      "b542f578dadd"
     ],
-    "8114100": [
-     1793485167,
-     "99809d321382"
-    ],
     "8120026": [
      1793485167,
      "138ed06504ff"
@@ -84453,10 +84599,6 @@
     "8189952": [
      1793485167,
      "7381cbe11f4c"
-    ],
-    "8190484": [
-     1793485167,
-     "c682f9ffcf06"
     ],
     "8190560": [
      1793485167,
@@ -85614,6 +85756,10 @@
      1795109451,
      "6b9fd56ee301"
     ],
+    "8398398": [
+     1796639388,
+     "4b42cbac7eef"
+    ],
     "8398543": [
      1796054793,
      "ee14bee81e3e"
@@ -85665,6 +85811,10 @@
     "8401469": [
      1795149048,
      "2318c577ccab"
+    ],
+    "8401675": [
+     1796639388,
+     "29e5fad39a8e"
     ],
     "8401723": [
      1796185189,
@@ -85770,6 +85920,14 @@
      1796362314,
      "9b5d53dbef41"
     ],
+    "8419938": [
+     1796639388,
+     "d4f48d7eef4f"
+    ],
+    "8420170": [
+     1796639388,
+     "b8a345b92272"
+    ],
     "8420466": [
      1796421518,
      "6e1f32177a25"
@@ -85834,6 +85992,14 @@
      1796362314,
      "9250ad623834"
     ],
+    "8440311": [
+     1796639388,
+     "691160f78db7"
+    ],
+    "8440359": [
+     1796639388,
+     "10144b9735e8"
+    ],
     "8443436": [
      1796362314,
      "1c3fcfd962bf"
@@ -85892,6 +86058,11 @@
      "980e04d7b4d5",
      1793871044
     ],
+    "2811065": [
+     1793800854,
+     "23c194e7f9ff",
+     1796639388
+    ],
     "2816270": [
      1793871044,
      "980e04d7b4d5",
@@ -85906,10 +86077,6 @@
     "2800892": [
      1793486441,
      "d95ca4db2607"
-    ],
-    "2811065": [
-     1793800854,
-     "23c194e7f9ff"
     ],
     "2824464": [
      1794418264,
@@ -85968,8 +86135,6 @@
    "since": "2026-10-31T22:40:41+00:00"
   },
   "red-hat@workday:redhat.wd5.myworkdayjobs.com/jobs": {
-   "err": "HTTP 429 from https://redhat.wd5.myworkdayjobs.com/wday/cxs/redhat/jobs/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/Amsterdam---MSO/Customer-Success-Executive_R-058438-1": [
      1795150847,
@@ -86085,11 +86250,6 @@
      1793485167,
      "2787c3c9830f",
      1794000646
-    ],
-    "/job/Remote-India/Principal-Technical-Support-Engineer_R-059908-1": [
-     1795150847,
-     "5768bdf605bb",
-     1795507248
     ],
     "/job/Remote-Ireland/Product-Security-Engineer-Senior-Product-Security-Engineer---Automation--Czech-Republic--Ireland--Portugal-_R-053038-1": [
      1795449650,
@@ -86458,6 +86618,10 @@
      1795150847,
      "5282d4fdde36"
     ],
+    "/job/New-Delhi/Strategic-Account-manager_R-053304": [
+     1796639388,
+     "d60cd1e9a6d2"
+    ],
     "/job/New-Delhi/Technical-Account-Manager---OpenShift_R-059640-1": [
      1795150847,
      "dac9979ca5c6"
@@ -86566,6 +86730,10 @@
      1795150847,
      "999026e74fcb"
     ],
+    "/job/Remote-India/Principal-Technical-Support-Engineer_R-059908-1": [
+     1795150847,
+     "5768bdf605bb"
+    ],
     "/job/Remote-Malaysia/Senior-Project-Manager---Technical_R-060496-1": [
      1796271352,
      "eb46db08c171"
@@ -86618,6 +86786,10 @@
      1795327242,
      "c71e3c1ab1de"
     ],
+    "/job/Remote-US-MA/Director--Sales-Regional_R-060390-1": [
+     1796639388,
+     "48783ecbbe38"
+    ],
     "/job/Remote-US-MD/Senior-Consultant--TS-SCI---Polygraph-Clearance-Requir_R-056272": [
      1795150847,
      "a447cfe4dace"
@@ -86637,6 +86809,10 @@
     "/job/Remote-US-NC/Senior-Software-Engineer_R-060575": [
      1795150847,
      "65c83ab39f62"
+    ],
+    "/job/Remote-US-NY/Sales-Account-Manager-3_R-060588-2": [
+     1796639388,
+     "7f08bc32cab4"
     ],
     "/job/Remote-US-PA/Senior-Manager--Corporate-Sales_R-060315-1": [
      1795150847,
@@ -87166,8 +87342,6 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "rockwell-automation@workday:rockwellautomation.wd1.myworkdayjobs.com/external_rockwell_automation": {
-   "err": "HTTP 429 from https://rockwellautomation.wd1.myworkdayjobs.com/wday/cxs/rockwellautomation/External_Rockwell_Automation/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/Brampton-Ontario-Canada/EDGE-Program--Technical-Sales---Consulting--Account-Manager--Canada-_R26-5258-2": [
      1793485167,
@@ -87473,6 +87647,11 @@
      1793485167,
      "a1a98559e2f0",
      1795435258
+    ],
+    "8122613": [
+     1793485167,
+     "2add55528f55",
+     1796639388
     ],
     "8123938": [
      1793808809,
@@ -87932,10 +88111,6 @@
      1793485167,
      "ea981bd639f9"
     ],
-    "8122613": [
-     1793485167,
-     "2add55528f55"
-    ],
     "8130460": [
      1793485167,
      "2f46a3b29053"
@@ -88055,6 +88230,10 @@
     "8223412": [
      1793485167,
      "a66ebf4410cb"
+    ],
+    "8223472": [
+     1796639388,
+     "ad991d1fe5a5"
     ],
     "8223656": [
      1793485167,
@@ -88743,6 +88922,10 @@
     "8415394": [
      1796107657,
      "46a7dec95a6c"
+    ],
+    "8419125": [
+     1796639388,
+     "a9937186bf07"
     ],
     "8420795": [
      1796362314,
@@ -90328,11 +90511,6 @@
      "188dd7388531",
      1793993443
     ],
-    "8236004": [
-     1793485167,
-     "e3d6bbfd5422",
-     1796523395
-    ],
     "8237426": [
      1793485167,
      "2b5f70e0a28a",
@@ -90397,6 +90575,11 @@
      1793485167,
      "e535ba389a3c",
      1793979045
+    ],
+    "8259091": [
+     1793485167,
+     "0605c5d4a4ef",
+     1796639388
     ],
     "8260850": [
      1793485167,
@@ -91284,6 +91467,10 @@
      1793485167,
      "43619a62e47b"
     ],
+    "8236004": [
+     1793485167,
+     "e3d6bbfd5422"
+    ],
     "8237131": [
      1793485167,
      "2052692b9061"
@@ -91307,10 +91494,6 @@
     "8250423": [
      1793485167,
      "224e350ac73a"
-    ],
-    "8259091": [
-     1793485167,
-     "0605c5d4a4ef"
     ],
     "8261007": [
      1793485167,
@@ -92968,8 +93151,6 @@
    "since": "2026-10-31T22:40:41+00:00"
   },
   "semtech-sierra-wireless@workday:semtech.wd1.myworkdayjobs.com/semtechcareers": {
-   "err": "HTTP 429 from https://semtech.wd1.myworkdayjobs.com/wday/cxs/semtech/SemtechCareers/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/CAN---Burlington-ON/Analog-Design-Engineer-Intern_REQ3622": [
      1793485167,
@@ -93175,7 +93356,7 @@
   },
   "servicenow@smartrecruiters:servicenow": {
    "err": "board returned 0 jobs (had 949); treating as outage",
-   "fails": 10,
+   "fails": 11,
    "gone": {
     "744000108296495": [
      1793485167,
@@ -101569,6 +101750,11 @@
      "ec08f4006212",
      1793840468
     ],
+    "079b5a33-2fcd-458e-b1ba-bde591bef4cd": [
+     1793485167,
+     "ea4c3c351fab",
+     1796639388
+    ],
     "07a0beb2-43ee-43bf-b178-9fed843affee": [
      1793485167,
      "42d87e2b178a",
@@ -101588,6 +101774,11 @@
      1793485167,
      "4377e96a0c70",
      1795138244
+    ],
+    "0efeec18-5623-4c69-b58b-1ffc6db5734c": [
+     1794475850,
+     "a72110ac6080",
+     1796639388
     ],
     "144f0be6-d6e0-4ef4-a927-c91163986d29": [
      1793485167,
@@ -101808,6 +101999,11 @@
      1793485167,
      "1cd974972647",
      1793955646
+    ],
+    "4ac3c96c-c842-4b53-aadf-10179e2cb1ba": [
+     1793485167,
+     "b0adb1ef3c3c",
+     1796639388
     ],
     "4d33c57c-655c-4784-b0f0-d37a07ad68a0": [
      1793485167,
@@ -102448,10 +102644,6 @@
      1793485167,
      "d191e80a5376"
     ],
-    "079b5a33-2fcd-458e-b1ba-bde591bef4cd": [
-     1793485167,
-     "ea4c3c351fab"
-    ],
     "079ef88d-700e-431a-a0fd-aabd26aa3e41": [
      1795435258,
      "48399ea7bba9"
@@ -102495,10 +102687,6 @@
     "0ddbb960-df61-4d19-82f1-e6cd5ab8dd64": [
      1793485167,
      "b6ffcba33c18"
-    ],
-    "0efeec18-5623-4c69-b58b-1ffc6db5734c": [
-     1794475850,
-     "a72110ac6080"
     ],
     "0f2d263b-37c1-4e5c-92b7-007818fbc0d5": [
      1793485167,
@@ -102583,6 +102771,10 @@
     "1bad12df-f443-426f-9d09-e96fc780d698": [
      1793485167,
      "8023fe7065dd"
+    ],
+    "1c3a8667-bf11-4091-b8e5-2ffcf1d19734": [
+     1796639388,
+     "5a5fef62027c"
     ],
     "1c8dbe2c-60b3-4d66-a73f-95dffe416626": [
      1794520849,
@@ -102895,10 +103087,6 @@
     "49fd7a30-f0e6-484e-bf44-3d4d2561c4f3": [
      1793485167,
      "6f082ded1cec"
-    ],
-    "4ac3c96c-c842-4b53-aadf-10179e2cb1ba": [
-     1793485167,
-     "b0adb1ef3c3c"
     ],
     "4acd9663-eeba-41d1-8bd9-6ee6a94e1bf4": [
      1793485167,
@@ -103672,6 +103860,10 @@
      1794523877,
      "1f2771ebee55"
     ],
+    "c25ed96e-b4cb-4394-a8a0-f613e9ade710": [
+     1796639388,
+     "2fd68d44e2f4"
+    ],
     "c392f794-c8f9-42f9-baf1-75eb27c56574": [
      1793485167,
      "a6a1f0cbd1f6"
@@ -104003,6 +104195,10 @@
     "fa9a28cc-aae8-4604-b92d-c38d9faec89f": [
      1795028489,
      "8a1f8eb0f841"
+    ],
+    "fb9bb236-860d-460a-8305-fccd0658e21a": [
+     1796639388,
+     "3683362aea74"
     ],
     "fbe9833c-f148-4f45-93ad-f34895a85b0a": [
      1793485167,
@@ -105895,6 +106091,11 @@
      "a34c1f554492",
      1796185189
     ],
+    "6570259": [
+     1793730675,
+     "ab244d093058",
+     1796639388
+    ],
     "6606581": [
      1793485167,
      "2146a61fb74b",
@@ -106100,6 +106301,11 @@
      "261862c43f87",
      1795458643
     ],
+    "7994443": [
+     1793485167,
+     "aca4fb6d6dac",
+     1796639388
+    ],
     "7997555": [
      1793656861,
      "48fd6c5d088c",
@@ -106179,6 +106385,11 @@
      1793485167,
      "b20dada3a31a",
      1793865668
+    ],
+    "8048266": [
+     1794245458,
+     "865ef127a5f8",
+     1796639388
     ],
     "8049722": [
      1793485167,
@@ -107335,11 +107546,6 @@
      "e0b658840967",
      1795703445
     ],
-    "8352485": [
-     1793863840,
-     "dc9a5e4fad33",
-     1794459647
-    ],
     "8354572": [
      1794398446,
      "810194bcb30b",
@@ -107520,10 +107726,6 @@
     "6570253": [
      1793485167,
      "850884686df8"
-    ],
-    "6570259": [
-     1793730675,
-     "ab244d093058"
     ],
     "7120766": [
      1793485167,
@@ -107909,10 +108111,6 @@
      1793485167,
      "e8d982f58293"
     ],
-    "7994443": [
-     1793485167,
-     "aca4fb6d6dac"
-    ],
     "7997359": [
      1795460459,
      "a9e1070bf84b"
@@ -107984,10 +108182,6 @@
     "8048193": [
      1793485167,
      "aa23791629ba"
-    ],
-    "8048266": [
-     1794245458,
-     "865ef127a5f8"
     ],
     "8049828": [
      1793485167,
@@ -109993,6 +110187,10 @@
      1794360643,
      "dfe2d6da603a"
     ],
+    "8352485": [
+     1793863840,
+     "dc9a5e4fad33"
+    ],
     "8352487": [
      1794981719,
      "16fa9893f094"
@@ -110476,6 +110674,10 @@
     "8442867": [
      1796362314,
      "173dd35c0ef0"
+    ],
+    "8444693": [
+     1796639388,
+     "b4fb1f50b177"
     ],
     "8447249": [
      1796421518,
@@ -113261,40 +113463,20 @@
      "e76a52e9dec3",
      1793982643
     ],
-    "5238460007": [
-     1793485167,
-     "b976460e85a6",
-     1794931284
-    ],
     "5238461007": [
      1793485167,
      "30ef3cd40e2e",
      1793982643
-    ],
-    "5238462007": [
-     1793485167,
-     "b4cbf29616a9",
-     1794931284
     ],
     "5238465007": [
      1793485167,
      "fc71ce3e12ee",
      1793982643
     ],
-    "5238466007": [
-     1793485167,
-     "0f695d4d35eb",
-     1794931284
-    ],
     "5238467007": [
      1793485167,
      "725c15bfa900",
      1793982643
-    ],
-    "5238468007": [
-     1793485167,
-     "9f4fd2a08d10",
-     1794931284
     ],
     "5238469007": [
      1793485167,
@@ -113516,6 +113698,22 @@
     "5233669007": [
      1793485167,
      "6fd839d404db"
+    ],
+    "5238460007": [
+     1793485167,
+     "b976460e85a6"
+    ],
+    "5238462007": [
+     1793485167,
+     "b4cbf29616a9"
+    ],
+    "5238466007": [
+     1793485167,
+     "0f695d4d35eb"
+    ],
+    "5238468007": [
+     1793485167,
+     "9f4fd2a08d10"
     ],
     "5238633007": [
      1793485167,
@@ -114160,6 +114358,11 @@
      "0f6e2caf9ad7",
      1793901659
     ],
+    "8249285": [
+     1793485167,
+     "3293aa6a9690",
+     1796639388
+    ],
     "8249615": [
      1793485167,
      "1b316db648ab",
@@ -114568,10 +114771,6 @@
     "8240487": [
      1793485167,
      "0105fdc488bb"
-    ],
-    "8249285": [
-     1793485167,
-     "3293aa6a9690"
     ],
     "8256114": [
      1793485167,
@@ -116569,8 +116768,6 @@
    "since": "2026-10-31T22:19:27+00:00"
   },
   "wolters-kluwer-teammate-standardfusion@workday:wk.wd3.myworkdayjobs.com/external": {
-   "err": "HTTP 429 from https://wk.wd3.myworkdayjobs.com/wday/cxs/wk/External/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/CAN---North-York/Customer-Service-Representative--Bilingual-French-English-_R0059998": [
      1793486441,
@@ -116650,8 +116847,6 @@
    "since": "2026-10-31T22:40:41+00:00"
   },
   "workday@workday:workday.wd5.myworkdayjobs.com/workday": {
-   "err": "HTTP 429 from https://workday.wd5.myworkdayjobs.com/wday/cxs/workday/Workday/jobs (after 4 attempts)",
-   "fails": 1,
    "gone": {
     "/job/Canada-BC-Vancouver/DevOps-Engineer--Evisort-AI_JR-0110243": [
      1793485167,
@@ -117872,6 +118067,11 @@
      "7b52c4a3d0ba",
      1793959260
     ],
+    "5215322007": [
+     1793485167,
+     "5a727f02bad7",
+     1796639388
+    ],
     "5215336007": [
      1793485167,
      "57896e20b78a",
@@ -118182,6 +118382,11 @@
      "7471e4ea48a4",
      1793707246
     ],
+    "5253923007": [
+     1793613652,
+     "f83ca35368ee",
+     1796639388
+    ],
     "5253929007": [
      1793485167,
      "f5dcf66598f4",
@@ -118216,6 +118421,11 @@
      1793485167,
      "29177c4a3aec",
      1795770103
+    ],
+    "5255852007": [
+     1793485167,
+     "4b3250542468",
+     1796639388
     ],
     "5256618007": [
      1793485167,
@@ -118382,6 +118592,11 @@
      "8b58f6b3e233",
      1794340879
     ],
+    "5269088007": [
+     1793485167,
+     "8593014bd752",
+     1796639388
+    ],
     "5269090007": [
      1793485167,
      "246000bab1a3",
@@ -118441,6 +118656,11 @@
      1794236456,
      "ec6fd12e6002",
      1794915160
+    ],
+    "5272058007": [
+     1793485167,
+     "4c473a51addd",
+     1796639388
     ],
     "5272060007": [
      1793485167,
@@ -119027,10 +119247,6 @@
      1793485167,
      "92d8312241b8"
     ],
-    "5215322007": [
-     1793485167,
-     "5a727f02bad7"
-    ],
     "5215890007": [
      1793485167,
      "3a94a3cc4370"
@@ -119359,10 +119575,6 @@
      1793485167,
      "b812b47593cc"
     ],
-    "5253923007": [
-     1793613652,
-     "f83ca35368ee"
-    ],
     "5253925007": [
      1795536064,
      "f5dcf66598f4"
@@ -119394,10 +119606,6 @@
     "5255124007": [
      1794006057,
      "1cc7fcea4f1f"
-    ],
-    "5255852007": [
-     1793485167,
-     "4b3250542468"
     ],
     "5255854007": [
      1793485167,
@@ -119539,10 +119747,6 @@
      1793593839,
      "f2bfea455cb7"
     ],
-    "5269088007": [
-     1793485167,
-     "8593014bd752"
-    ],
     "5269094007": [
      1793485167,
      "96479738a08e"
@@ -119650,10 +119854,6 @@
     "5272056007": [
      1793485167,
      "6bba6893f59e"
-    ],
-    "5272058007": [
-     1793485167,
-     "4c473a51addd"
     ],
     "5273283007": [
      1793485167,
@@ -120143,6 +120343,10 @@
      1796441794,
      "6b544cc97f8f"
     ],
+    "5314631007": [
+     1796639388,
+     "209601e7f03a"
+    ],
     "5315118007": [
      1796271352,
      "60d508fd3edd"
@@ -120154,6 +120358,10 @@
     "5316686007": [
      1796584467,
      "4c304358e1d5"
+    ],
+    "5318256007": [
+     1796639388,
+     "d9d3aa2ff5c8"
     ]
    },
    "name": "Zscaler",
